@@ -709,7 +709,35 @@ export const commonMistakesThatReduceYourAccidentSettlementInFloridaBlog = {
   },
 };
 
+export const commonCausesOfRideshareAccidentsTampaBlog = {
+  title:
+    "Common Causes of Rideshare Accidents in Tampa and Who Pays for Them",
+  metaTitle: "Common Causes of Rideshare Accidents in Tampa, FL",
+  metaDescription:
+    "Distracted driving, fatigue, curb stops and drunk drivers cause most Tampa rideshare crashes. See who pays under Florida law with McCulloch Law, P.A.",
+  slug: "common-causes-of-rideshare-accidents-in-tampa-fl",
+  date: "November 29, 2026",
+  createdAt: "2026-11-29T00:00:00.000Z",
+  category: "Rideshare Accidents",
+  published: true,
+  excerpt:
+    "Distracted driving due to app use, driver fatigue, rushing to pickups, abrupt curb stops, and impaired drivers cause most Tampa rideshare accidents. Learn who pays under Florida law.",
+  featuredImage: {
+    image: {
+      url: "/images/static-blogs/common-causes-of-rideshare-accidents-in-tampa-fl.webp",
+    },
+    altText:
+      "Damaged Uber car after a crash in Tampa next to a smartphone showing Uber and Lyft logos and a claim checklist.",
+    title: "Common Causes of Rideshare Accidents in Tampa & Liability",
+    description:
+      "Learn the most common causes of rideshare accidents in Tampa, who is liable for damages, how Uber and Lyft insurance coverage works, and your legal options.",
+    caption:
+      "Understand liability, rideshare insurance coverage, and legal options after an Uber or Lyft accident in Tampa.",
+  },
+};
+
 export const staticBlogs = [
+  commonCausesOfRideshareAccidentsTampaBlog,
   commonMistakesThatReduceYourAccidentSettlementInFloridaBlog,
   canDomesticViolenceChargesBeDroppedInFloridaBlog,
   duiVsDwiWhatsTheDifferenceInFloridaLawBlog,

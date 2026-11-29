@@ -11,6 +11,7 @@ import UnderageDuiChargesValricoFloridaLawyer from "@/components/static-blogs/bl
 import AssaultChargesExplained from "@/components/static-blogs/blogs/Assault Charges Explained";
 import WhatMakesAnAssaultChargeAggravated from "@/components/static-blogs/blogs/what-makes-an-assault-charge-aggravated";
 import BatteryChargesAndDefensesClearwater from "@/components/static-blogs/blogs/battery-charges-and-defenses-explained-by-a-battery-defense-attorney-in-clearwater";
+import CommonCausesOfRideshareAccidentsTampa from "@/components/static-blogs/blogs/common-causes-of-rideshare-accidents-in-tampa-and-who-pays-for-them";
 import ViolatingRestrainingOrder from "@/components/static-blogs/blogs/What Violating a Restraining Order Means According to a Restraining Order Lawyer in Pinellas County";
 import InjunctionHearingsTampa from "@/components/static-blogs/blogs/Injunction Hearings Explained by an Injunction Defense Attorney in Tampa";
 import DomesticViolenceNoContactOrders from "@/components/static-blogs/blogs/How a Domestic Violence Lawyer in Hillsborough County Handles No-Contact Orders";
@@ -62,6 +63,8 @@ const SLUG_ALIASES: Record<string, string> = {
   "can-domestic-violence-charges-be-dropped-in-fl": "can-domestic-violence-charges-be-dropped-in-florida",
   "common-mistakes-that-reduce-accident-settlement-fl":
     "common-mistakes-that-reduce-your-accident-settlement-in-florida",
+  "common-causes-of-rideshare-accidents-in-tampa-and-who-pays-for-them":
+    "common-causes-of-rideshare-accidents-in-tampa-fl",
 };
 
 function resolveStaticSlug(rawSlug: string): string {
@@ -280,6 +283,16 @@ export default async function Page({ params }: { params: { slug: string } }) {
 
   if (params.slug === "battery-charges-and-defenses-explained-by-a-battery-defense-attorney-in-clearwater") {
     return <BatteryChargesAndDefensesClearwater />;
+  }
+
+  if (
+    params.slug === "common-causes-of-rideshare-accidents-in-tampa-fl" ||
+    params.slug === "common-causes-of-rideshare-accidents-in-tampa-fl.tsx" ||
+    params.slug === "Common Causes of Rideshare Accidents in Tampa and Who Pays for Them" ||
+    decodeURIComponent(params.slug).trim().toLowerCase().replace(/\.tsx$/, "").replace(/\s+/g, "-") ===
+      "common-causes-of-rideshare-accidents-in-tampa-and-who-pays-for-them"
+  ) {
+    return <CommonCausesOfRideshareAccidentsTampa />;
   }
 
   if (params.slug === "dui-accident-injury-claim") {
