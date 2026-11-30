@@ -17,12 +17,12 @@ export default function PIStatuteSection({
   imagePath = "/images/seo-services/best-personal-injury-lawyer-tampa-car-accidents/evidence-folder.png",
 }: PIStatuteSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center max-w-6xl mx-auto">
           
-          <div className="lg:col-span-6 flex flex-col space-y-6">
+          <div className="lg:col-span-6 flex flex-col space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />
               <div className="w-8 h-8 rounded-full border border-primary/60 bg-primary/10 flex items-center justify-center text-primary shadow-sm shrink-0">
@@ -52,7 +52,7 @@ export default function PIStatuteSection({
             </div>
           </div>
 
-          <div className="lg:col-span-6 flex flex-col space-y-6">
+          <div className="lg:col-span-6 flex flex-col space-y-4">
             <div className="relative w-full h-[300px] sm:h-[360px] rounded-2xl overflow-hidden shadow-xl border border-slate-200/80">
               <Image
                 src={imagePath}

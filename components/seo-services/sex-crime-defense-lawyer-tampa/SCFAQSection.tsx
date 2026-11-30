@@ -81,7 +81,7 @@ export default function SCFAQSection({
     <section className="w-full bg-slate-50 py-12 md:py-20 font-sans text-slate-800 relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-12 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-8 md:mb-16">
           <div className="flex items-center gap-2 mb-3">
             <span className="text-xs font-bold uppercase tracking-widest text-primary">
               {highlightedText}
@@ -100,10 +100,10 @@ export default function SCFAQSection({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start max-w-6xl mx-auto">
           
-          <div className="lg:col-span-4 flex flex-col space-y-6">
-            <div className="relative w-full h-[280px] sm:h-[340px] rounded-3xl overflow-hidden shadow-xl border border-slate-200">
+          <div className="lg:col-span-4 flex flex-col space-y-4">
+            <div className="relative w-full h-[150px] md:h-[280px] sm:h-[340px] rounded-3xl overflow-hidden shadow-xl border border-slate-200">
               <Image
                 src={headerImagePath}
                 alt="Tampa Legal Scales and Gavel FAQ"

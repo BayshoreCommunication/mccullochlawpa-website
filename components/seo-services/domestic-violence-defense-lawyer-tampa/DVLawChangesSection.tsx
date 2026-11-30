@@ -76,14 +76,14 @@ export default function DomesticViolenceLawChangesSection({
   items = defaultLawChangeItems,
 }: DomesticViolenceLawChangesSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
           
           {/* ==================================================== */}
           {/* LEFT COLUMN: TITLE, EMBLEM, COURTHOUSE IMAGE & CTA   */}
           {/* ==================================================== */}
-          <div className="lg:col-span-5 flex flex-col space-y-6">
+          <div className="lg:col-span-5 flex flex-col space-y-4">
             
             {/* Top Emblem Divider */}
             <div className="flex items-center gap-3">

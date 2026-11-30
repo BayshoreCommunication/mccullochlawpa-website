@@ -72,7 +72,7 @@ export default function JDChildRightsSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -91,7 +91,7 @@ export default function JDChildRightsSection({
         </div>
 
         {/* 4 RIGHTS GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-6 max-w-6xl mx-auto">
           {items.map((item) => (
             <div
               key={item.id}

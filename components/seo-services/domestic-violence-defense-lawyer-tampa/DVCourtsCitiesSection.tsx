@@ -107,14 +107,14 @@ export default function DVCourtsCitiesSection({
   bannerImagePath = "/images/seo-services/domestic-violence-defense-lawyer-tampa/courts-cities-banner.png",
 }: DVCourtsCitiesSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* ==================================================== */}
         {/* TOP HERO BANNER: TITLE LEFT + PANORAMIC IMAGE RIGHT  */}
         {/* ==================================================== */}
-        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md mb-8 overflow-hidden relative">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md mb-6 overflow-hidden relative">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             
             {/* Title & Subtitle Left */}
             <div className="lg:col-span-5 flex flex-col space-y-4">
@@ -150,7 +150,7 @@ export default function DVCourtsCitiesSection({
         {/* ==================================================== */}
         {/* BOTTOM AREA: GOOGLE MAP (LEFT) + ADDRESS (RIGHT)     */}
         {/* ==================================================== */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
 
           {/* LEFT: Google Maps Embed */}
           <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200/80 min-h-[380px]">
@@ -167,7 +167,7 @@ export default function DVCourtsCitiesSection({
           </div>
 
           {/* RIGHT: Address Info Card */}
-          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md flex flex-col justify-center space-y-6">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md flex flex-col justify-center space-y-4">
 
             {/* Office Name Badge */}
             <div className="w-full bg-[#0B1B2D] text-white rounded-full py-3.5 px-6 flex items-center justify-center gap-3 shadow-md border border-slate-800">

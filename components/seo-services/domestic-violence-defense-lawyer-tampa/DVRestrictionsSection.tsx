@@ -102,7 +102,7 @@ export default function DomesticViolenceRestrictionsSection({
         {/* ==================================================== */}
         {/* SECTION HEADER                                       */}
         {/* ==================================================== */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-14">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-14">
           
           {/* Emblem Divider Top */}
           <div className="flex items-center justify-center gap-3 mb-3">
@@ -134,10 +134,10 @@ export default function DomesticViolenceRestrictionsSection({
         {/* ==================================================== */}
         {/* GRID CARD CONTAINER                                  */}
         {/* ==================================================== */}
-        <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
+        <div className="max-w-6xl mx-auto space-y-4 sm:space-y-6">
           
           {/* ROW 1: 3 CARDS */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-6">
             {topThreeItems.map((item) => (
               <div
                 key={item.id}
@@ -169,7 +169,7 @@ export default function DomesticViolenceRestrictionsSection({
           </div>
 
           {/* ROW 2: 2 CARDS */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:max-w-4xl lg:mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-6 lg:max-w-4xl lg:mx-auto">
             {bottomTwoItems.map((item) => (
               <div
                 key={item.id}

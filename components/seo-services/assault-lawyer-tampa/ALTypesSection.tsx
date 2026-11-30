@@ -106,7 +106,7 @@ export default function ALTypesSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-14">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-6 md:mb-14">
           <div className="max-w-3xl">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight tracking-tight mb-3">
               {title}

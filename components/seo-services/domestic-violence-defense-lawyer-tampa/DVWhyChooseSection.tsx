@@ -76,13 +76,13 @@ export default function DomesticViolenceWhyChooseSection({
   row2Items = defaultRow2Items,
 }: DomesticViolenceWhyChooseSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* ==================================================== */}
         {/* SECTION HEADER                                       */}
         {/* ==================================================== */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-14">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-14">
           
           {/* Main Title */}
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-4">

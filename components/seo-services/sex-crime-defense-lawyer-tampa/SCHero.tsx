@@ -22,7 +22,7 @@ export interface SCHeroSectionProps {
 }
 
 export default function SCHero({
-  bgImagePath = "/images/seo-services/domestic-violence-defense-lawyer-tampa/hero-bg.png",
+  bgImagePath = "/images/seo-services/domestic-violence-defense-lawyer-tampa/hero-bg.webp",
   personImagePath = "/images/hero/Attorney.png",
   titleLine1 = "Accused in Tampa?",
   titleLine2 = "",
@@ -52,7 +52,7 @@ export default function SCHero({
 
       {/* MAIN CONTAINER */}
       <div className="relative z-20 max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10 pt-6 md:pt-10 pb-0">
-        <div className="flex flex-col lg:flex-row items-center lg:items-stretch gap-8 lg:gap-12">
+        <div className="flex flex-col lg:flex-row items-center lg:items-stretch gap-6 lg:gap-8">
           
           <div className="w-full lg:w-1/2 order-1 lg:order-2 flex flex-col items-center justify-end relative min-h-[380px] sm:min-h-[460px] md:min-h-[520px] lg:min-h-[580px]">
             <div className="relative w-full h-[380px] sm:h-[460px] md:h-[520px] lg:h-[580px] flex items-end justify-center lg:justify-start lg:pl-2 xl:pl-6">
@@ -136,7 +136,7 @@ export default function SCHero({
               {paragraph2 && (typeof paragraph2 === "string" ? <p>{paragraph2}</p> : paragraph2)}
             </div>
 
-            <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-8 sm:mt-10">
+            <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-6 sm:mt-6">
               <a
                 href={phoneCallHref}
                 className="group inline-flex items-center gap-3.5 bg-[#0B1B2D] hover:bg-[#06121E] text-white px-6 py-3.5 rounded-2xl shadow-xl transition-all duration-300 border border-slate-800 hover:border-primary/50 hover:scale-[1.02]"

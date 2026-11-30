@@ -22,7 +22,7 @@ export default function PIFreeCaseReviewSection({
   paragraph2 = "",
   phoneNumber = "(813) 444-2817",
   phoneHref = "tel:8134442817",
-  bgImagePath = "/images/seo-services/best-personal-injury-lawyer-tampa-car-accidents/hero-bg.png",
+  bgImagePath = "/images/seo-services/best-personal-injury-lawyer-tampa-car-accidents/hero-bg.webp",
   attorneyImagePath = "/images/hero/Attorney.png",
 }: PIFreeCaseReviewSectionProps) {
   return (
@@ -40,9 +40,9 @@ export default function PIFreeCaseReviewSection({
       <div className="relative z-10 max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         <div className="bg-gradient-to-br from-[#0d2137] to-[#081524] rounded-3xl p-8 sm:p-12 md:p-16 border border-slate-700/80 shadow-2xl relative overflow-hidden max-w-6xl mx-auto">
           
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             
-            <div className="lg:col-span-8 flex flex-col space-y-6">
+            <div className="lg:col-span-8 flex flex-col space-y-4">
               <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 px-3.5 py-1.5 rounded-full self-start">
                 <FaShieldAlt className="w-3.5 h-3.5 text-primary" />
                 <span className="text-xs font-bold uppercase tracking-widest text-primary">

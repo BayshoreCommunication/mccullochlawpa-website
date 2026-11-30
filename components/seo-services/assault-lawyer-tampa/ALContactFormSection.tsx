@@ -69,10 +69,10 @@ export default function ALContactFormSection({
     <section className="w-full bg-slate-50 py-12 md:py-20 font-sans border-b border-slate-200">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         <div className="bg-white rounded-3xl p-6 sm:p-10 lg:p-14 border border-slate-200 shadow-xl max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
             
             {/* LEFT COLUMN: TEXT & VALUE PROPS */}
-            <div className="lg:col-span-5 flex flex-col justify-center space-y-6">
+            <div className="lg:col-span-5 flex flex-col justify-center space-y-4">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-[#8A6516] text-xs font-semibold w-fit">
                 <span className="w-2 h-2 rounded-full bg-[#8A6516]" />
                 {highlightedText}

@@ -105,16 +105,16 @@ export default function DVServesSection({
   imagePath = "/images/seo-services/domestic-violence-defense-lawyer-tampa/tampa-skyline-palms.png",
 }: DVServesSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* TOP SECTION: GRID LAYOUT FOR LEFT COLUMN AND RIGHT PRACTICE AREAS */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-6 items-start">
           
           {/* ==================================================== */}
           {/* LEFT COLUMN: TITLE, PARAGRAPH, IMAGE & CTA          */}
           {/* ==================================================== */}
-          <div className="lg:col-span-4 flex flex-col space-y-6">
+          <div className="lg:col-span-4 flex flex-col space-y-4">
             {/* Title */}
             <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-bold text-slate-900 leading-tight tracking-tight">
               {title.split(highlightedText)[0]}
@@ -318,7 +318,7 @@ export default function DVServesSection({
         {/* ==================================================== */}
         {/* BOTTOM FEATURE BAR (DARK NAVY FULL WIDTH)            */}
         {/* ==================================================== */}
-        <div className="mt-12 bg-[#06121E] rounded-2xl p-6 text-white shadow-xl border border-slate-800">
+        <div className="mt-8 bg-[#06121E] rounded-2xl p-6 text-white shadow-xl border border-slate-800">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-800">
             
             {/* Feature 1 */}

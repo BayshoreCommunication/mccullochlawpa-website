@@ -115,7 +115,7 @@ export default function JuvenileDefenseLawyerTampaPage({
   }
 
   return (
-    <div className="flex flex-col min-h-screen bg-slate-900 text-white selection:bg-primary selection:text-slate-900">
+    <div className="flex flex-col min-h-[600px] md:min-h-[720px] bg-slate-900 text-white selection:bg-primary selection:text-slate-900">
       <Navbar />
       <main className="flex-grow">{sections}</main>
       <Footer />

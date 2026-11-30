@@ -36,7 +36,7 @@ export default function ALFreeCaseReviewSection({
   return (
     <section className="w-full bg-[#0B1B2D] py-14 md:py-20 text-white font-sans relative overflow-hidden border-t border-b border-primary/20">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="max-w-4xl mx-auto text-center space-y-6">
+        <div className="max-w-4xl mx-auto text-center space-y-4">
           
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/30 text-primary text-xs font-semibold uppercase tracking-wider">
             <FaShieldAlt className="w-3.5 h-3.5" />

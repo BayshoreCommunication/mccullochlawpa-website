@@ -36,7 +36,7 @@ export default function TDUFreeCaseReviewSection({
 
           <div className="w-16 h-[3px] bg-primary rounded-full mb-6" />
 
-          <p className="text-slate-300 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mb-8">
+          <p className="text-slate-300 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             {paragraph}
           </p>
 
@@ -71,7 +71,7 @@ export default function TDUFreeCaseReviewSection({
             </Link>
           </div>
 
-          <div className="mt-8 flex items-center justify-center gap-2 text-xs text-slate-400">
+          <div className="mt-6 flex items-center justify-center gap-2 text-xs text-slate-400">
             <FaMapMarkerAlt className="w-3.5 h-3.5 text-primary" />
             <span>238 E Davis Blvd, Suite 202 Tampa, FL 33606</span>
           </div>

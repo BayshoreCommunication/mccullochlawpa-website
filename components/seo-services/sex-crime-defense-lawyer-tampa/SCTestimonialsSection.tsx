@@ -46,7 +46,7 @@ export default function SCTestimonialsSection({
     <section className="w-full bg-[#081524] text-white py-12 md:py-20 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10 relative z-10">
         
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <div className="flex items-center gap-2 mb-3">
             {[...Array(5)].map((_, i) => (
               <FaStar key={i} className="w-5 h-5 text-primary" />
@@ -64,7 +64,7 @@ export default function SCTestimonialsSection({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-6 max-w-6xl mx-auto">
           {items.map((item) => (
             <div
               key={item.id}
@@ -84,7 +84,7 @@ export default function SCTestimonialsSection({
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-700/60 flex items-center justify-between">
+              <div className="mt-5 pt-4 border-t border-slate-700/60 flex items-center justify-between">
                 <span className="text-sm font-bold text-white tracking-wide">
                   {item.name}
                 </span>

@@ -90,7 +90,7 @@ export default function RDWhyChooseSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -109,7 +109,7 @@ export default function RDWhyChooseSection({
         </div>
 
         {/* 2 COLUMNS: IMAGE & 4 VALUE PROPOSITIONS */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center max-w-6xl mx-auto">
           <div className="lg:col-span-5 relative w-full h-[380px] sm:h-[460px] lg:h-[540px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200">
             <Image
               src={imagePath}

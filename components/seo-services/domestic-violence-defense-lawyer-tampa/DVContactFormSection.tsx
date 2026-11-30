@@ -68,7 +68,7 @@ export default function DVContactFormSection({
   return (
     <section className="w-full bg-slate-50 py-12 md:py-20 font-sans">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-16 items-start">
 
           {/* ============================================ */}
           {/* LEFT COLUMN: Title, Benefits, Phone CTA      */}

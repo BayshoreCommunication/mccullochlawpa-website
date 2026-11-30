@@ -55,7 +55,7 @@ export default function ALTestimonialsSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -70,7 +70,7 @@ export default function ALTestimonialsSection({
         </div>
 
         {/* TESTIMONIALS GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-6 max-w-6xl mx-auto">
           {testimonials.map((item) => (
             <div
               key={item.id}
@@ -92,7 +92,7 @@ export default function ALTestimonialsSection({
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-800 relative z-10">
+              <div className="mt-5 pt-4 border-t border-slate-800 relative z-10">
                 <span className="font-bold text-white text-base">
                   {item.name}
                 </span>

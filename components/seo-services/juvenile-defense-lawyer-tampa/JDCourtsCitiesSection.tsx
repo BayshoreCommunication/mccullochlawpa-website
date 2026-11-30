@@ -16,12 +16,12 @@ export default function JDCourtsCitiesSection({
   bannerImagePath = "/images/seo-services/juvenile-defense-lawyer-tampa/tampa-hillsborough-county-criminal-court-hearings-fl.webp",
 }: JDCourtsCitiesSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden border-b border-slate-200">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden border-b border-slate-200">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* TOP HERO BANNER */}
-        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md mb-8 overflow-hidden relative max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md mb-6 overflow-hidden relative max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             
             <div className="lg:col-span-5 flex flex-col space-y-4">
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold text-slate-900 leading-tight tracking-tight">
@@ -53,7 +53,7 @@ export default function JDCourtsCitiesSection({
         </div>
 
         {/* BOTTOM AREA: GOOGLE MAP + ADDRESS */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch max-w-6xl mx-auto">
 
           {/* LEFT: Google Maps Embed */}
           <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200/80 min-h-[380px]">

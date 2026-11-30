@@ -77,7 +77,7 @@ export default function ALFAQSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <div className="relative w-16 h-16 sm:w-20 sm:h-20 mb-4">
             <Image
               src={headerImagePath}

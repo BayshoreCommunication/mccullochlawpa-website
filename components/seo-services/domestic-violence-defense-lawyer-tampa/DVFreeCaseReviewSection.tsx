@@ -74,12 +74,12 @@ export default function FreeCaseReviewSection({
       </div>
 
       <div className="relative z-10 max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           {/* ==================================================== */}
           {/* LEFT COLUMN: TITLE, PARAGRAPHS, CTA BUTTONS          */}
           {/* ==================================================== */}
-          <div className="lg:col-span-7 flex flex-col space-y-6">
+          <div className="lg:col-span-7 flex flex-col space-y-4">
             
             {/* Top Shield Emblem Divider */}
             <div className="flex items-center gap-3">
@@ -141,7 +141,7 @@ export default function FreeCaseReviewSection({
 
           
           <div className="lg:col-span-5 flex justify-center lg:justify-end lg:items-end h-full">
-            <div className="w-full max-w-[380px] bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 text-slate-900 flex flex-col items-center text-center lg:mt-12 transition-transform hover:scale-[1.02] duration-300">
+            <div className="w-full max-w-[380px] bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 text-slate-900 flex flex-col items-center text-center lg:mt-8 transition-transform hover:scale-[1.02] duration-300">
               
               {/* Card Body */}
               <div className="p-5 sm:p-6 flex flex-col items-center w-full">

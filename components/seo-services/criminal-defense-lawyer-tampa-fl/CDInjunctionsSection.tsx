@@ -85,10 +85,10 @@ export default function CDInjunctionsSection({
   items = defaultInjunctionItems,
 }: CDInjunctionsSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-14">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-14">
           <div className="flex items-center justify-center gap-3 mb-3">
             <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />
             <div className="w-8 h-8 rounded-full border border-primary/60 bg-primary/10 flex items-center justify-center text-primary shadow-sm">
@@ -106,7 +106,7 @@ export default function CDInjunctionsSection({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center max-w-6xl mx-auto">
           
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
             {items.map((item) => (
@@ -135,7 +135,7 @@ export default function CDInjunctionsSection({
             ))}
           </div>
 
-          <div className="lg:col-span-5 flex flex-col space-y-6">
+          <div className="lg:col-span-5 flex flex-col space-y-4">
             <div className="relative w-full h-[320px] sm:h-[400px] rounded-2xl overflow-hidden shadow-xl border border-slate-200/80">
               <Image
                 src={imagePath}

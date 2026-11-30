@@ -99,7 +99,7 @@ export default function DrunkDrivingAccidentPage({
   }
 
   return (
-    <div className="w-full min-h-screen flex flex-col bg-white font-sans">
+    <div className="w-full min-h-[600px] md:min-h-[720px] flex flex-col bg-white font-sans">
       <Navbar />
       <main className="flex-grow font-sans">
         <DDHero {...heroProps} />

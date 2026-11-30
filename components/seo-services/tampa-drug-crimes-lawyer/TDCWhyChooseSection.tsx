@@ -58,7 +58,7 @@ export default function TDCWhyChooseSection({
   return (
     <section className="w-full bg-slate-900 py-12 md:py-20 text-white font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -67,7 +67,7 @@ export default function TDCWhyChooseSection({
             {subTitle}
           </p>
 
-          <div className="flex items-center justify-center gap-3 mt-5">
+          <div className="flex items-center justify-center gap-3 mt-4">
             <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />
             <div className="w-8 h-8 rounded-full border border-primary/60 bg-primary/10 flex items-center justify-center text-primary shadow-sm">
               <FaCheckCircle className="w-4 h-4 text-primary" />
@@ -76,7 +76,7 @@ export default function TDCWhyChooseSection({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center max-w-6xl mx-auto">
           <div className="lg:col-span-5 relative w-full h-[380px] sm:h-[480px] rounded-3xl overflow-hidden shadow-2xl border border-slate-800">
             <Image
               src={imagePath}
@@ -92,7 +92,7 @@ export default function TDCWhyChooseSection({
             </div>
           </div>
 
-          <div className="lg:col-span-7 flex flex-col space-y-6">
+          <div className="lg:col-span-7 flex flex-col space-y-4">
             {items.map((item) => (
               <div
                 key={item.id}

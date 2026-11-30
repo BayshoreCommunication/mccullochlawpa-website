@@ -71,13 +71,13 @@ export default function DomesticViolencePenaltiesSection({
   penalties = defaultPenalties,
 }: DomesticViolencePenaltiesSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-8 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-8 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* ==================================================== */}
         {/* SECTION HEADER                                       */}
         {/* ==================================================== */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-14">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-14">
           
           {/* Main Title */}
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-3">
@@ -107,11 +107,11 @@ export default function DomesticViolencePenaltiesSection({
         {/* ==================================================== */}
         {/* PENALTIES STACKED CARD LIST                          */}
         {/* ==================================================== */}
-        <div className="max-w-5xl mx-auto space-y-6">
+        <div className="max-w-5xl mx-auto space-y-4">
           {penalties.map((item) => (
             <div
               key={item.id}
-              className="bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-primary/40 transition-all duration-300 group p-6 sm:p-8 flex flex-col md:flex-row items-start gap-6 lg:gap-10 relative overflow-hidden"
+              className="bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-primary/40 transition-all duration-300 group p-6 sm:p-8 flex flex-col md:flex-row items-start gap-6 lg:gap-6 relative overflow-hidden"
             >
               {/* Subtle top border hover highlight */}
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

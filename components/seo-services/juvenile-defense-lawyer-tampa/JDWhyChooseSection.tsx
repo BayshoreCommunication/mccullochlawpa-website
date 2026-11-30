@@ -66,7 +66,7 @@ export default function JDWhyChooseSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -85,7 +85,7 @@ export default function JDWhyChooseSection({
         </div>
 
         {/* MAIN CONTENT: 2-COLUMN LAYOUT (IMAGE & 4 ITEMS) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch max-w-6xl mx-auto">
           
           {/* IMAGE COLUMN */}
           <div className="lg:col-span-5 relative min-h-[380px] sm:min-h-[460px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-slate-900 flex flex-col justify-end">

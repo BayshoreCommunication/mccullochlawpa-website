@@ -33,7 +33,7 @@ export interface HeroSectionProps {
 }
 
 export default function DomesticViolenceHero({
-  bgImagePath = "/images/seo-services/domestic-violence-defense-lawyer-tampa/hero-bg.png",
+  bgImagePath = "/images/seo-services/domestic-violence-defense-lawyer-tampa/hero-bg.webp",
   personImagePath = "/images/hero/Attorney.png",
   titleLine1 = "Tampa Domestic Violence Defense Lawyer —",
   titleLine2 = "",
@@ -66,7 +66,7 @@ export default function DomesticViolenceHero({
       {/* MAIN CONTAINER */}
       <div className="relative z-20 max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10 pt-6 md:pt-10 pb-0">
         {/* FLEX / GRID LAYOUT: Mobile Person Top, Desktop Text Left & Person Right */}
-        <div className="flex flex-col lg:flex-row items-center lg:items-stretch gap-8 lg:gap-12">
+        <div className="flex flex-col lg:flex-row items-center lg:items-stretch gap-6 lg:gap-8">
           
           
           <div className="w-full lg:w-1/2 order-1 lg:order-2 flex flex-col items-center justify-end relative min-h-[380px] sm:min-h-[460px] md:min-h-[520px] lg:min-h-[580px]">
@@ -162,7 +162,7 @@ export default function DomesticViolenceHero({
             </div>
 
             {/* CTA BUTTONS SECTION */}
-            <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-8 sm:mt-10">
+            <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-6 sm:mt-6">
               
               {/* Phone Call Button (Dark Pill) */}
               <a

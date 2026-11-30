@@ -77,7 +77,7 @@ export default function CILOwedCostsSection({
   return (
     <section className="w-full bg-slate-50 py-12 md:py-20 font-sans">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -86,7 +86,7 @@ export default function CILOwedCostsSection({
             {subTitle}
           </p>
 
-          <div className="flex items-center justify-center gap-3 mt-5">
+          <div className="flex items-center justify-center gap-3 mt-4">
             <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />
             <div className="w-8 h-8 rounded-full border border-primary/60 bg-primary/10 flex items-center justify-center text-primary shadow-sm">
               <FaBalanceScale className="w-4 h-4 text-primary" />
@@ -95,7 +95,7 @@ export default function CILOwedCostsSection({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-6 max-w-7xl mx-auto">
           {items.map((item) => (
             <div
               key={item.id}

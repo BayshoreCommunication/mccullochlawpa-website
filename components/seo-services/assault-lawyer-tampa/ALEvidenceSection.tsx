@@ -117,7 +117,7 @@ export default function ALEvidenceSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -126,7 +126,7 @@ export default function ALEvidenceSection({
             {subTitle}
           </p>
 
-          <div className="flex items-center justify-center gap-3 mt-5">
+          <div className="flex items-center justify-center gap-3 mt-4">
             <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />
             <div className="w-8 h-8 rounded-full border border-primary/60 bg-primary/10 flex items-center justify-center text-primary shadow-sm">
               <FaFolderOpen className="w-4 h-4 text-primary" />
@@ -136,7 +136,7 @@ export default function ALEvidenceSection({
         </div>
 
         {/* INTERACTIVE EVIDENCE VIEWER */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 max-w-6xl mx-auto items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 max-w-6xl mx-auto items-stretch">
           
           {/* LEFT: LIST OF ITEMS */}
           <div className="lg:col-span-6 space-y-2.5 max-h-[580px] overflow-y-auto pr-2 custom-scrollbar">

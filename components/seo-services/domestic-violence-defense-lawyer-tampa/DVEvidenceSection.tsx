@@ -86,12 +86,12 @@ export default function DomesticViolenceEvidenceSection({
   return (
     <section className="w-full bg-slate-50/70 py-8 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
           
           {/* ==================================================== */}
           {/* LEFT COLUMN: TITLE, EMBLEM, IMAGE & DARK CTA CARD     */}
           {/* ==================================================== */}
-          <div className="lg:col-span-5 flex flex-col space-y-6">
+          <div className="lg:col-span-5 flex flex-col space-y-4">
             
             {/* Title */}
             <h2 className="text-2xl sm:text-3xl lg:text-[38px] font-bold text-slate-900 leading-tight tracking-tight">

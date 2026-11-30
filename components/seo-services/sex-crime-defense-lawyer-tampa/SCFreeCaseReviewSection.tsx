@@ -66,9 +66,9 @@ export default function SCFreeCaseReviewSection({
       </div>
 
       <div className="relative z-10 max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
-          <div className="lg:col-span-7 flex flex-col space-y-6">
+          <div className="lg:col-span-7 flex flex-col space-y-4">
             
             <div className="flex items-center gap-3">
               <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />

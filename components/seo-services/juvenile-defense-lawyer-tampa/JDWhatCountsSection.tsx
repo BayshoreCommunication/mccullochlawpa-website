@@ -16,7 +16,7 @@ export default function JDWhatCountsSection({
     <section className="w-full bg-slate-900 py-12 md:py-20 text-white font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         {/* SECTION HEADER: What Counts as a Juvenile Offense Under Florida Law? */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-14">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-14">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -35,7 +35,7 @@ export default function JDWhatCountsSection({
         </div>
 
         {/* 3 H3 CARDS */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-6 max-w-6xl mx-auto">
           
           {/* H3 CARD 1: Conduct That Can Lead to a Juvenile Delinquency Case */}
           <div className="bg-[#0c1a29] rounded-3xl p-6 sm:p-8 border border-slate-800 hover:border-primary/50 transition-all duration-300 shadow-xl flex flex-col justify-between group">

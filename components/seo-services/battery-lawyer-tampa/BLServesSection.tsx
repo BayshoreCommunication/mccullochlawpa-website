@@ -75,7 +75,7 @@ export default function BLServesSection({
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10 relative z-10">
         
         {/* HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-16">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight tracking-tight mb-3">
             {title}
           </h2>
@@ -84,7 +84,7 @@ export default function BLServesSection({
             {subTitle}
           </p>
 
-          <div className="flex items-center justify-center gap-3 mt-5">
+          <div className="flex items-center justify-center gap-3 mt-4">
             <div className="w-12 sm:w-16 h-[2px] bg-primary/50 rounded-full" />
             <div className="w-8 h-8 rounded-full border border-primary/60 bg-primary/10 flex items-center justify-center text-primary shadow-sm">
               <FaShieldAlt className="w-4 h-4 text-primary" />
@@ -94,7 +94,7 @@ export default function BLServesSection({
         </div>
 
         {/* TWO BOXES: PERSONAL INJURY & CRIMINAL DEFENSE */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-6xl mx-auto">
           
           {/* PERSONAL INJURY BOX */}
           <div className="bg-[#0c1a29]/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl flex flex-col">

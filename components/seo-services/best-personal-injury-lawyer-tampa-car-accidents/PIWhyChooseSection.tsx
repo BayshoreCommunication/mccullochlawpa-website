@@ -73,11 +73,11 @@ export default function PIWhyChooseSection({
   row2Items = defaultRow2Items,
 }: PIWhyChooseSectionProps) {
   return (
-    <section className="w-full bg-slate-50/70 py-10 md:py-16 text-slate-800 font-sans relative overflow-hidden">
+    <section className="w-full bg-slate-50/70 py-10 md:py-8 text-slate-800 font-sans relative overflow-hidden">
       <div className="max-w-[1640px] mx-auto px-4 sm:px-6 md:px-10">
         
         {/* SECTION HEADER */}
-        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-10 md:mb-14">
+        <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto mb-6 md:mb-14">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-slate-900 leading-tight tracking-tight mb-4">
             {title.split(highlightedText)[0]}
             <span className="text-primary">{highlightedText}</span>
@@ -101,7 +101,7 @@ export default function PIWhyChooseSection({
         <div className="max-w-6xl mx-auto">
           
           {/* ROW 1: 3 COLUMNS */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
             {row1Items.map((item) => (
               <div
                 key={item.id}
