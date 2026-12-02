@@ -456,7 +456,7 @@ export default async function WhatMakesAnAssaultChargeAggravated() {
               <p>
                 Our{" "}
                 <Link
-                  href="/criminal-defense-attorney"
+                  href="/criminal-defense-lawyer-tampa-fl"
                   className="font-semibold text-[#BA8E2D] underline"
                 >
                   criminal defense overview page

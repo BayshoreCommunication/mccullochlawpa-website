@@ -663,7 +663,7 @@ export default async function HowADuiAffectsYourJobAndLicenseInFlorida() {
               <p>
                 Attorney <span className="font-bold text-[#1B2639]">Drew McCulloch</span>, a former Hillsborough County prosecutor who has tried more than 100 cases to verdict, built McCulloch Law, P.A. specifically to run the criminal defense and the license defense together. That&apos;s the coordination that keeps a single bad night from becoming a permanent mark on your license, your CDL, or your professional standing. Learn more about how the firm{" "}
                 <Link
-                  href="/dui-defense-attorney"
+                  href="/practice/dui"
                   className="font-semibold text-[#BA8E2D] underline"
                 >
                   handles DUI defense in Tampa
@@ -680,7 +680,7 @@ export default async function HowADuiAffectsYourJobAndLicenseInFlorida() {
               <p>
                 If a DUI is putting your license, your CDL, or your professional standing at risk, the{" "}
                 <Link
-                  href="/criminal-defense-attorney"
+                  href="/criminal-defense-lawyer-tampa-fl"
                   className="font-semibold text-[#BA8E2D] underline"
                 >
                   firm&apos;s criminal defense practice

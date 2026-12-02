@@ -13,13 +13,13 @@
   },
   {
     "path": "/assault-lawyer-tampa",
-    "lastModified": "2026-11-08T12:30:56.897Z",
+    "lastModified": "2026-11-24T08:30:45.329Z",
     "changeFrequency": "weekly",
     "priority": 0.9
   },
   {
     "path": "/battery-lawyer-tampa",
-    "lastModified": "2026-11-08T12:52:13.698Z",
+    "lastModified": "2026-11-24T08:54:30.732Z",
     "changeFrequency": "weekly",
     "priority": 0.9
   },
@@ -54,12 +54,6 @@
     "priority": 0.8
   },
   {
-    "path": "/criminal-defense-attorney",
-    "lastModified": "2026-06-24T03:30:37.605Z",
-    "changeFrequency": "weekly",
-    "priority": 0.8
-  },
-  {
     "path": "/criminal-defense-lawyer-tampa-fl",
     "lastModified": "2026-08-19T10:45:55.971Z",
     "changeFrequency": "weekly",
@@ -78,12 +72,6 @@
     "priority": 0.9
   },
   {
-    "path": "/dui-defense-attorney",
-    "lastModified": "2026-06-24T03:30:33.749Z",
-    "changeFrequency": "weekly",
-    "priority": 0.8
-  },
-  {
     "path": "/fraud-defense-lawyer-tampa",
     "lastModified": "2026-08-19T10:46:03.848Z",
     "changeFrequency": "weekly",
@@ -97,7 +85,7 @@
   },
   {
     "path": "/juvenile-defense-lawyer-tampa",
-    "lastModified": "2026-11-09T05:41:00.466Z",
+    "lastModified": "2026-11-24T09:39:07.547Z",
     "changeFrequency": "weekly",
     "priority": 0.9
   },
@@ -109,7 +97,7 @@
   },
   {
     "path": "/robbery-defense-attorney-tampa",
-    "lastModified": "2026-11-09T05:21:53.118Z",
+    "lastModified": "2026-11-24T09:05:40.132Z",
     "changeFrequency": "weekly",
     "priority": 0.9
   },
