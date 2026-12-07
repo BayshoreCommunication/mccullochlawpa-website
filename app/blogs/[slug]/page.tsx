@@ -31,6 +31,7 @@ import CanYouSueUberOrLyftAfterAnAccidentInFlorida from "@/components/static-blo
 import DuiVsDwiWhatsTheDifferenceInFloridaLaw from "@/components/static-blogs/blogs/dui-vs-dwi-whats-the-difference-in-florida-law";
 import CanDomesticViolenceChargesBeDroppedInFlorida from "@/components/static-blogs/blogs/can-domestic-violence-charges-be-dropped-in-florida";
 import CommonMistakesThatReduceYourAccidentSettlementInFlorida from "@/components/static-blogs/blogs/common-mistakes-that-reduce-your-accident-settlement-in-florida";
+import HowCriminalChargesAffectYourFutureEmploymentInFlorida from "@/components/static-blogs/blogs/how-criminal-charges-affect-your-future-employment-in-florida";
 import { staticBlogs } from "@/components/static-blogs/staticBlogData";
 
 // ---------- Styling ----------
@@ -65,6 +66,8 @@ const SLUG_ALIASES: Record<string, string> = {
     "common-mistakes-that-reduce-your-accident-settlement-in-florida",
   "common-causes-of-rideshare-accidents-in-tampa-and-who-pays-for-them":
     "common-causes-of-rideshare-accidents-in-tampa-fl",
+  "how-criminal-charges-affect-future-employment-fl":
+    "how-criminal-charges-affect-your-future-employment-in-florida",
 };
 
 function resolveStaticSlug(rawSlug: string): string {
@@ -149,6 +152,13 @@ export async function generateMetadata({
 // ---------- MAIN PAGE ----------
 export default async function Page({ params }: { params: { slug: string } }) {
   const resolvedParamSlug = resolveStaticSlug(params.slug);
+
+  if (
+    resolvedParamSlug ===
+    "how-criminal-charges-affect-your-future-employment-in-florida"
+  ) {
+    return <HowCriminalChargesAffectYourFutureEmploymentInFlorida />;
+  }
 
   if (
     resolvedParamSlug ===
@@ -290,7 +300,7 @@ export default async function Page({ params }: { params: { slug: string } }) {
     params.slug === "common-causes-of-rideshare-accidents-in-tampa-fl.tsx" ||
     params.slug === "Common Causes of Rideshare Accidents in Tampa and Who Pays for Them" ||
     decodeURIComponent(params.slug).trim().toLowerCase().replace(/\.tsx$/, "").replace(/\s+/g, "-") ===
-      "common-causes-of-rideshare-accidents-in-tampa-and-who-pays-for-them"
+    "common-causes-of-rideshare-accidents-in-tampa-and-who-pays-for-them"
   ) {
     return <CommonCausesOfRideshareAccidentsTampa />;
   }
@@ -382,7 +392,8 @@ export default async function Page({ params }: { params: { slug: string } }) {
               <p className="text-sm italic text-black mt-4">
                 {postDate(blog.createdAt)}
               </p>
-              <h1 className="text-2xl md:text-4xl font-bold text-[#1B2639] my-6">
+
+              <h1 className="text-2xl md:text-4xl font-bold text-[#1B2639] my-6">
                 {blog.title}
               </h1>
 

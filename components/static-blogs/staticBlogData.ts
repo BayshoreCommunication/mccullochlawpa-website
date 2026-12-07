@@ -736,7 +736,35 @@ export const commonCausesOfRideshareAccidentsTampaBlog = {
   },
 };
 
+export const howCriminalChargesAffectYourFutureEmploymentInFloridaBlog = {
+  title: "How Criminal Charges Affect Your Future Employment in Florida",
+  metaTitle: "How Criminal Charges Affect Your Career in Florida",
+  metaDescription:
+    "Private Florida employers can ask about arrests and charges, while dismissed or sealed cases stay hidden. Federal hiring guardrails gone in October 2026.",
+  slug: "how-criminal-charges-affect-your-future-employment-in-florida",
+  date: "December 7, 2026",
+  createdAt: "2026-12-07T00:00:00.000Z",
+  updatedAt: "2026-12-07T00:00:00.000Z",
+  category: "Criminal Defense",
+  published: true,
+  excerpt:
+    "Private Florida employers can ask about arrests and charges, while dismissed, diverted, or sealed cases can protect your career. Learn how court outcomes control background checks.",
+  featuredImage: {
+    image: {
+      url: "/images/static-blogs/how-criminal-charges-affect-future-employment-fl.webp",
+    },
+    altText:
+      "Job applicant in a suit sitting across from an interviewer holding a background check form beside an employment law book and gavel.",
+    title: "How Criminal Charges Affect Your Future Employment in FL",
+    description:
+      "Learn how criminal charges and arrests affect your future employment in Florida, including employer background checks, disclosure rules, and record sealing options.",
+    caption:
+      "Understand how criminal records impact job opportunities and background checks in Florida, and explore legal defense options.",
+  },
+};
+
 export const staticBlogs = [
+  howCriminalChargesAffectYourFutureEmploymentInFloridaBlog,
   commonCausesOfRideshareAccidentsTampaBlog,
   commonMistakesThatReduceYourAccidentSettlementInFloridaBlog,
   canDomesticViolenceChargesBeDroppedInFloridaBlog,
