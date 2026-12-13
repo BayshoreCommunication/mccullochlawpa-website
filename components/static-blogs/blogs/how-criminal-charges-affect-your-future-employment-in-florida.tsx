@@ -792,33 +792,37 @@ export default async function HowCriminalChargesAffectYourFutureEmploymentInFlor
                   </div>
                 </div>
 
-                <div className="grid grid-cols-5 gap-2 sm:gap-4 items-end pt-4 border-b border-gray-300 pb-2 min-h-[240px]">
-                  {confinementBars.map((bar) => (
-                    <div
-                      key={bar.level}
-                      className="flex flex-col items-center justify-end"
-                    >
-                      <span className="text-[11px] sm:text-xs font-bold text-[#1B2639] mb-2 text-center">
-                        {bar.maxText}
-                      </span>
+                <div className="overflow-x-auto">
+                  <div className="min-w-[460px] grid grid-cols-5 gap-3 sm:gap-4 items-end pt-4">
+                    {confinementBars.map((bar) => (
                       <div
-                        style={{ height: `${bar.heightPx}px` }}
-                        className={`w-full max-w-[72px] rounded-t-sm ${
-                          bar.coveredByRule ? "bg-[#1B2639]" : "bg-slate-500"
-                        }`}
-                      />
-                    </div>
-                  ))}
-                </div>
-                <div className="grid grid-cols-5 gap-2 sm:gap-4 pt-2">
-                  {confinementBars.map((bar) => (
-                    <div
-                      key={bar.level}
-                      className="text-[10px] sm:text-xs text-center font-medium text-gray-700 leading-tight"
-                    >
-                      {bar.level}
-                    </div>
-                  ))}
+                        key={bar.level}
+                        className="flex flex-col items-center justify-end"
+                      >
+                        <div className="w-full flex flex-col items-center justify-end border-b border-gray-300 pb-2 min-h-[230px]">
+                          <span className="text-xs font-bold text-[#1B2639] mb-2 text-center">
+                            {bar.maxText}
+                          </span>
+                          <div
+                            style={{ height: `${bar.heightPx}px` }}
+                            className={`w-full max-w-[72px] rounded-t-sm ${
+                              bar.coveredByRule
+                                ? "bg-[#1B2639]"
+                                : "bg-slate-500"
+                            }`}
+                          />
+                        </div>
+                        <div className="pt-2 text-xs text-center font-medium text-gray-700 leading-tight">
+                          {bar.level}
+                          <span className="sr-only">
+                            {bar.coveredByRule
+                              ? " — Public employer can deny if job related"
+                              : " — Outside the public employer rule"}
+                          </span>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
                 </div>
 
                 <p className="mt-4 pt-3 border-t border-gray-100 text-xs text-gray-500 italic text-justify">
@@ -989,6 +993,7 @@ export default async function HowCriminalChargesAffectYourFutureEmploymentInFlor
                   <div className="relative w-[100px] h-[66px] shrink-0 overflow-hidden rounded bg-gray-50">
                     <Image
                       fill
+                      sizes="100px"
                       src={
                         blog.featuredImage?.image?.url ||
                         "/images/placeholder.jpg"
