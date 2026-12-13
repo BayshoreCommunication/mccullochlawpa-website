@@ -1,0 +1,17 @@
+export { default as BGHero } from "./BGHero";
+export { default as BGContactFormSection } from "./BGContactFormSection";
+export { default as BGWhatCountsSection } from "./BGWhatCountsSection";
+export { default as BGTypesSection } from "./BGTypesSection";
+export { default as BGPenaltiesSection } from "./BGPenaltiesSection";
+export { default as BGEvidenceSection } from "./BGEvidenceSection";
+export { default as BGDefensesSection } from "./BGDefensesSection";
+export { default as BGWhatHappensAfterArrestSection } from "./BGWhatHappensAfterArrestSection";
+export { default as BGCommonMistakesSection } from "./BGCommonMistakesSection";
+export { default as BGHowWeHandleSection } from "./BGHowWeHandleSection";
+export { default as BGWhyChooseSection } from "./BGWhyChooseSection";
+export { default as BGApartSection } from "./BGApartSection";
+export { default as BGServesSection } from "./BGServesSection";
+export { default as BGCourtsCitiesSection } from "./BGCourtsCitiesSection";
+export { default as BGTestimonialsSection } from "./BGTestimonialsSection";
+export { default as BGFreeCaseReviewSection } from "./BGFreeCaseReviewSection";
+export { default as BGFAQSection } from "./BGFAQSection";
