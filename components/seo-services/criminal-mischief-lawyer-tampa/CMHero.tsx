@@ -59,8 +59,8 @@ export default function CMHero({
           className="object-cover object-center opacity-40 lg:opacity-100"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/40 lg:to-transparent z-10" />
-        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-transparent to-slate-950/80 z-10 lg:hidden" />
+        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/95 lg:to-transparent z-10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/95 to-white z-10 lg:hidden" />
       </div>
 
       {/* MAIN CONTAINER */}

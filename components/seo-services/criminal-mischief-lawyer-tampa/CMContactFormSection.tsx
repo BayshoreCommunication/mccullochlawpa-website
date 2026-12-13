@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { send } from "emailjs-com";
 import { IoIosCall } from "react-icons/io";
 
 export interface CMContactFormSectionProps {
@@ -9,6 +10,9 @@ export interface CMContactFormSectionProps {
   phoneNumber?: string;
   phoneHref?: string;
 }
+
+const INPUT_CLASS =
+  "w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-[#8A6516] focus:outline-none focus:ring-2 focus:ring-[#8A6516]/40";
 
 export default function CMContactFormSection({
   title = "Facing Criminal Mischief Charges in Tampa? Get a Free, Confidential Case Review",
@@ -22,7 +26,9 @@ export default function CMContactFormSection({
     email: "",
     caseDescription: "",
   });
+  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -30,9 +36,36 @@ export default function CMContactFormSection({
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setSubmitError("");
+    try {
+      await send(
+        "service_6x5cpjm",
+        "template_g8p45zg",
+        {
+          name: formData.fullName,
+          email: formData.email,
+          phone: formData.phoneNumber,
+          message: `[Criminal Mischief Lawyer Tampa] ${formData.caseDescription}`,
+        },
+        "hs3WVDN7AYB4zTkhu"
+      );
+      setSubmitted(true);
+      setFormData({
+        fullName: "",
+        phoneNumber: "",
+        email: "",
+        caseDescription: "",
+      });
+    } catch {
+      setSubmitError(
+        "Unable to send your request right now. Please call (813) 444-2817 directly."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -108,7 +141,7 @@ export default function CMContactFormSection({
                           required
                           value={formData.fullName}
                           onChange={handleChange}
-                          className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-primary focus:outline-none"
+                          className={INPUT_CLASS}
                         />
                       </div>
                       <div>
@@ -125,7 +158,7 @@ export default function CMContactFormSection({
                           required
                           value={formData.phoneNumber}
                           onChange={handleChange}
-                          className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-primary focus:outline-none"
+                          className={INPUT_CLASS}
                         />
                       </div>
                     </div>
@@ -144,7 +177,7 @@ export default function CMContactFormSection({
                         required
                         value={formData.email}
                         onChange={handleChange}
-                        className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-primary focus:outline-none"
+                        className={INPUT_CLASS}
                       />
                     </div>
 
@@ -162,15 +195,22 @@ export default function CMContactFormSection({
                         required
                         value={formData.caseDescription}
                         onChange={handleChange}
-                        className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-primary focus:outline-none"
+                        className={INPUT_CLASS}
                       />
                     </div>
 
+                    {submitError && (
+                      <p role="alert" className="text-sm font-medium text-red-700">
+                        {submitError}
+                      </p>
+                    )}
+
                     <button
                       type="submit"
-                      className="w-full py-3.5 px-6 rounded-xl bg-primary text-slate-950 font-bold text-base hover:bg-[#d4a843] transition-colors shadow-md"
+                      disabled={submitting}
+                      className="w-full py-3.5 px-6 rounded-xl bg-primary text-slate-950 font-bold text-base hover:bg-[#d4a843] disabled:opacity-60 transition-colors shadow-md"
                     >
-                      Request Free Case Review
+                      {submitting ? "Sending..." : "Request Free Case Review"}
                     </button>
                   </form>
                 )}
