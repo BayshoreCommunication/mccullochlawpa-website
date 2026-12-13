@@ -31,19 +31,20 @@ export default function CMWhyChooseSection() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-6xl mx-auto">
           {/* IMAGE COLUMN */}
-          <div className="lg:col-span-5 relative min-h-[360px] sm:min-h-[440px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-slate-900">
-            <Image
-              src="/images/seo-services/criminal-mischief-lawyer-tampa/experienced-tampa-criminal-mischief-lawyer-mcculloch.webp"
-              alt="Experienced Tampa criminal mischief lawyer Drew McCulloch providing dedicated property damage defense"
-              title="Experienced Tampa Criminal Mischief Lawyer McCulloch"
-              data-description="Former Hillsborough County Assistant State Attorney Drew McCulloch brings over 100 jury trials to defending criminal mischief charges across Tampa Bay."
-              fill
-              className="object-cover object-top hover:scale-105 transition-transform duration-500"
-              sizes="(max-width: 1024px) 100vw, 40vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+          <div className="lg:col-span-5 lg:sticky lg:top-28">
+            <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-slate-900">
+              <Image
+                src="/images/seo-services/criminal-mischief-lawyer-tampa/experienced-tampa-criminal-mischief-lawyer-mcculloch.webp"
+                alt="Experienced Tampa criminal mischief lawyer Drew McCulloch providing dedicated property damage defense"
+                title="Experienced Tampa Criminal Mischief Lawyer McCulloch"
+                data-description="Former Hillsborough County Assistant State Attorney Drew McCulloch brings over 100 jury trials to defending criminal mischief charges across Tampa Bay."
+                fill
+                className="object-cover object-center hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 1024px) 100vw, 40vw"
+              />
+            </div>
           </div>
 
           {/* CONTENT COLUMN */}

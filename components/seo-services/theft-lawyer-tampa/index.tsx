@@ -1,0 +1,17 @@
+export { default as TLHero } from "./TLHero";
+export { default as TLContactFormSection } from "./TLContactFormSection";
+export { default as TLWhatCountsSection } from "./TLWhatCountsSection";
+export { default as TLTypesSection } from "./TLTypesSection";
+export { default as TLPenaltiesSection } from "./TLPenaltiesSection";
+export { default as TLEvidenceSection } from "./TLEvidenceSection";
+export { default as TLDefensesSection } from "./TLDefensesSection";
+export { default as TLWhatHappensAfterArrestSection } from "./TLWhatHappensAfterArrestSection";
+export { default as TLCommonMistakesSection } from "./TLCommonMistakesSection";
+export { default as TLHowWeHandleSection } from "./TLHowWeHandleSection";
+export { default as TLWhyChooseSection } from "./TLWhyChooseSection";
+export { default as TLApartSection } from "./TLApartSection";
+export { default as TLServesSection } from "./TLServesSection";
+export { default as TLCourtsCitiesSection } from "./TLCourtsCitiesSection";
+export { default as TLTestimonialsSection } from "./TLTestimonialsSection";
+export { default as TLFreeCaseReviewSection } from "./TLFreeCaseReviewSection";
+export { default as TLFAQSection } from "./TLFAQSection";
