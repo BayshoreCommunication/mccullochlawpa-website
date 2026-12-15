@@ -763,7 +763,35 @@ export const howCriminalChargesAffectYourFutureEmploymentInFloridaBlog = {
   },
 };
 
+export const whatHappensAfterADrugArrestInFloridaBlog = {
+  title: "What Happens After a Drug Arrest in Florida?",
+  metaTitle: "What Happens to You After a Florida Drug Arrest?",
+  metaDescription:
+    "After a Florida drug arrest, you see a judge in 24 hours and prosecutors decide on charges in 30 days. Miss one date and the state keeps your car.",
+  slug: "what-happens-after-a-drug-arrest-in-florida",
+  date: "December 15, 2026",
+  createdAt: "2026-12-15T00:00:00.000Z",
+  updatedAt: "2026-12-15T00:00:00.000Z",
+  category: "Drug Crimes Defense",
+  published: true,
+  excerpt:
+    "After a Florida drug arrest, you're booked, appear before a judge within 24 hours, and the State Attorney decides on formal charges in about 30 days. Learn how to protect your rights.",
+  featuredImage: {
+    image: {
+      url: "/images/static-blogs/mcculloch-law-what-happens-after-drug-arrest-florida.webp",
+    },
+    altText:
+      "McCulloch Law graphic showing a Florida police drug arrest, gavel, law books, and controlled substances.",
+    title: "What Happens After a Drug Arrest in Florida? Legal Guide",
+    description:
+      "Find out what happens after a drug arrest in Florida with this legal guide from McCulloch Law, P.A. Understand the booking process, criminal charges, potential penalties, and how an experienced Florida defense attorney can protect your rights.",
+    caption:
+      "Learn the legal steps and defense options following a Florida drug arrest with guidance from McCulloch Law, P.A.",
+  },
+};
+
 export const staticBlogs = [
+  whatHappensAfterADrugArrestInFloridaBlog,
   howCriminalChargesAffectYourFutureEmploymentInFloridaBlog,
   commonCausesOfRideshareAccidentsTampaBlog,
   commonMistakesThatReduceYourAccidentSettlementInFloridaBlog,

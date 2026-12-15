@@ -32,6 +32,7 @@ import DuiVsDwiWhatsTheDifferenceInFloridaLaw from "@/components/static-blogs/bl
 import CanDomesticViolenceChargesBeDroppedInFlorida from "@/components/static-blogs/blogs/can-domestic-violence-charges-be-dropped-in-florida";
 import CommonMistakesThatReduceYourAccidentSettlementInFlorida from "@/components/static-blogs/blogs/common-mistakes-that-reduce-your-accident-settlement-in-florida";
 import HowCriminalChargesAffectYourFutureEmploymentInFlorida from "@/components/static-blogs/blogs/how-criminal-charges-affect-your-future-employment-in-florida";
+import WhatHappensAfterADrugArrestInFlorida from "@/components/static-blogs/blogs/what-happens-after-a-drug-arrest-in-florida";
 import { staticBlogs } from "@/components/static-blogs/staticBlogData";
 
 // ---------- Styling ----------
@@ -68,6 +69,8 @@ const SLUG_ALIASES: Record<string, string> = {
     "common-causes-of-rideshare-accidents-in-tampa-fl",
   "how-criminal-charges-affect-future-employment-fl":
     "how-criminal-charges-affect-your-future-employment-in-florida",
+  "mcculloch-law-what-happens-after-drug-arrest-florida":
+    "what-happens-after-a-drug-arrest-in-florida",
 };
 
 function resolveStaticSlug(rawSlug: string): string {
@@ -152,6 +155,10 @@ export async function generateMetadata({
 // ---------- MAIN PAGE ----------
 export default async function Page({ params }: { params: { slug: string } }) {
   const resolvedParamSlug = resolveStaticSlug(params.slug);
+
+  if (resolvedParamSlug === "what-happens-after-a-drug-arrest-in-florida") {
+    return <WhatHappensAfterADrugArrestInFlorida />;
+  }
 
   if (
     resolvedParamSlug ===
