@@ -517,13 +517,13 @@ export default async function WhatHappensAfterADrugArrestInFlorida() {
                   The clock after a Florida drug arrest
                 </h3>
                 <div className="overflow-x-auto">
-                  <div className="min-w-[580px] grid grid-cols-7 gap-3 items-end pt-4">
+                  <div className="min-w-[580px] grid grid-cols-7 gap-3 items-start pt-4">
                     {clockBars.map((bar) => (
                       <div
                         key={bar.label}
-                        className="flex flex-col items-center justify-end"
+                        className="flex flex-col items-center"
                       >
-                        <div className="w-full flex flex-col items-center justify-end border-b border-gray-300 pb-2 min-h-[220px]">
+                        <div className="w-full flex flex-col items-center justify-end border-b border-gray-300 pb-2 h-[230px]">
                           <span className="text-sm font-bold text-[#1B2639] mb-1.5">
                             {bar.days}
                           </span>

@@ -19,9 +19,6 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.mcfloridalaw.com"),
   alternates: {
     canonical: "/",
-    languages: {
-      "en-US": "/en-US",
-    },
   },
 
   openGraph: {
