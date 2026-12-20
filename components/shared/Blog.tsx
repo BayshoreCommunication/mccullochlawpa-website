@@ -13,7 +13,6 @@ function extractTextFromHtml(htmlString: string): string {
 export default async function Blog() {
   const blogPostData = await GetAllPostData();
 
-  // Limit to maximum 3 published blogs
   const apiBlogs =
     blogPostData?.data?.filter(
       (blog: any) =>
@@ -29,16 +28,16 @@ export default async function Blog() {
         {/* Header */}
         <div className="flex flex-col items-center justify-center mb-12 max-w-3xl mx-auto">
           <Stagger>
-            <Reveal tag="h2" y={100} opacityFrom={0} duration={3}>
+            <Reveal y={40} opacityFrom={0} duration={1}>
               <p className="text-base font-normal text-[#666666] mb-4 border-b-1 border-primary inline-block">
                 Latest Blogs
               </p>
             </Reveal>
 
-            <Reveal tag="h2" y={100} opacityFrom={0} duration={3}>
+            <Reveal y={40} opacityFrom={0} duration={1}>
               <h2 className="text-3xl md:text-4xl font-bold text-black text-center">
                 Top <span className="text-[#BA8E2D]">Blogs</span> Related To
-                Law, Cases & Consulting
+                Law, Cases &amp; Consulting
               </h2>
             </Reveal>
           </Stagger>
@@ -47,7 +46,7 @@ export default async function Blog() {
         {/* Blog Cards */}
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {publishedBlogs.length > 0 ? (
-            publishedBlogs.map((blog: any, index: number) => {
+            publishedBlogs.map((blog: any) => {
               const description = blog.excerpt
                 ? blog.excerpt
                 : blog.body
@@ -55,14 +54,15 @@ export default async function Blog() {
                   : blog.description || "Read more about this blog post.";
 
               return (
-                <Reveal key={index} y={100} opacityFrom={0} duration={3}>
-                  <div className="group bg-white rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 h-full cursor-pointer hover:scale-105 duration-200">
+                <Reveal key={blog.slug} y={40} opacityFrom={0} duration={1}>
+                  <article className="group bg-white rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 h-full flex flex-col hover:scale-105 duration-200">
                     {/* Featured Image */}
                     <Image
                       src={blog.featuredImage?.image?.url || "/placeholder.png"}
-                      alt={blog.title}
+                      alt={blog.featuredImage?.altText || blog.title}
                       width={1000}
-                      height={800}
+                      height={510}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="w-full h-auto object-cover object-top rounded-t-xl"
                     />
 
@@ -80,6 +80,7 @@ export default async function Blog() {
                                 year: "numeric",
                                 month: "short",
                                 day: "numeric",
+                                timeZone: "UTC",
                               }
                             )}
                         </p>
@@ -92,13 +93,14 @@ export default async function Blog() {
                       <div>
                         <Link
                           href={`/blogs/${blog.slug}`}
+                          aria-label={`Read more about ${blog.title}`}
                           className="px-6 py-4 bg-[#BA8E2D] text-white inline-flex items-center gap-2 rounded-sm hover:bg-white hover:text-[#BA8E2D] mt-4 duration-300"
                         >
-                          Read More <IoIosArrowForward />
+                          Read More <IoIosArrowForward aria-hidden="true" />
                         </Link>
                       </div>
                     </div>
-                  </div>
+                  </article>
                 </Reveal>
               );
             })

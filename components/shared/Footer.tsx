@@ -5,17 +5,14 @@ import Link from "next/link";
 import { FaMapMarkerAlt } from "react-icons/fa";
 import {
   FaEnvelope,
-  FaGlobe,
   FaPhone,
   FaYoutube,
   FaSquareXTwitter,
 } from "react-icons/fa6";
-
 import {
   FaFacebookF,
   FaLinkedinIn,
   FaInstagram,
-  FaGoogle,
   FaBalanceScale,
   FaYelp,
   FaTiktok,
@@ -30,11 +27,11 @@ export default function Footer() {
           {/* Column 1 - Logo + Info */}
           <div>
             <Image
-              src="/images/footer-logo.png"
-              alt="Logo"
-              width={200}
-              height={70}
-              className="w-[180px] md:w-[240px]"
+              src="/images/optimized/footer-logo.webp"
+              alt="McCulloch Law, P.A."
+              width={240}
+              height={75}
+              className="w-[180px] md:w-[240px] h-auto"
             />
 
             <p className="text-sm mt-4 leading-relaxed">
@@ -42,70 +39,73 @@ export default function Footer() {
             </p>
 
             {/* Social Icons */}
-            {/* Social Icons */}
             <div className="flex gap-4 text-[#D4A017] text-lg mt-5">
-              <Link
+              <a
                 href="https://www.facebook.com/mccullochlawtpa"
                 aria-label="Facebook"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaFacebookF />
-              </Link>
+                <FaFacebookF aria-hidden="true" />
+              </a>
 
-              <Link
+              <a
                 href="https://www.linkedin.com/company/mcculloch-law-p-a/"
                 aria-label="LinkedIn"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaLinkedinIn />
-              </Link>
+                <FaLinkedinIn aria-hidden="true" />
+              </a>
 
-              <Link
+              <a
                 href="https://www.instagram.com/mccullochlawtpa/"
                 aria-label="Instagram"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaInstagram />
-              </Link>
+                <FaInstagram aria-hidden="true" />
+              </a>
 
-              {/* Avvo (no official icon in react-icons – using FaBalanceScale as the legal symbol) */}
               <Link href="/contact" aria-label="Avvo">
-                <FaBalanceScale />
+                <FaBalanceScale aria-hidden="true" />
               </Link>
 
-              {/* Yelp */}
-              <Link
+              <a
                 href="https://www.yelp.com/biz/mcculloch-law-p-a-tampa-10?utm_campaign=www_business_share_popup&utm_medium=copy_link&utm_source=(direct)"
                 aria-label="Yelp"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaYelp />
-              </Link>
+                <FaYelp aria-hidden="true" />
+              </a>
 
-              <Link
+              <a
                 href="https://x.com/McCullochLawTPA"
-                aria-label="Google My Business"
+                aria-label="X (Twitter)"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaSquareXTwitter />
-              </Link>
+                <FaSquareXTwitter aria-hidden="true" />
+              </a>
 
-              {/* TikTok */}
-              <Link
+              <a
                 href="https://www.tiktok.com/@mcculllochlawtpa"
                 aria-label="TikTok"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaTiktok />
-              </Link>
-              {/* YouTube */}
-              <Link
+                <FaTiktok aria-hidden="true" />
+              </a>
+
+              <a
                 href="https://www.youtube.com/@mccullochlawtpa"
                 aria-label="YouTube"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <FaYoutube />
-              </Link>
+                <FaYoutube aria-hidden="true" />
+              </a>
             </div>
           </div>
 
@@ -128,11 +128,6 @@ export default function Footer() {
                   Our Services
                 </Link>
               </li>
-              {/* <li>
-                <Link href="/case-study" className="hover:text-[#D4A017]">
-                  Case Study
-                </Link>
-              </li> */}
               <li>
                 <Link href="/blogs" className="hover:text-[#D4A017]">
                   Our Blog
@@ -152,7 +147,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
-                  href="https://www.mcfloridalaw.com/practice/auto-accident"
+                  href="/practice/auto-accident"
                   className="hover:text-[#D4A017]"
                 >
                   Auto Accidents
@@ -160,7 +155,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="https://www.mcfloridalaw.com/practice/slip-trip-fall"
+                  href="/practice/slip-trip-fall"
                   className="hover:text-[#D4A017]"
                 >
                   Slip and Fall
@@ -168,7 +163,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="https://www.mcfloridalaw.com/practice/dog-bites"
+                  href="/practice/dog-bites"
                   className="hover:text-[#D4A017]"
                 >
                   Dog Bites
@@ -176,23 +171,20 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="https://www.mcfloridalaw.com/practice/drug-crimes"
+                  href="/practice/drug-crimes"
                   className="hover:text-[#D4A017]"
                 >
                   Drug Crimes
                 </Link>
               </li>
               <li>
-                <Link
-                  href="https://www.mcfloridalaw.com/practice/dui"
-                  className="hover:text-[#D4A017]"
-                >
+                <Link href="/practice/dui" className="hover:text-[#D4A017]">
                   DUI
                 </Link>
               </li>
               <li>
                 <Link
-                  href="https://www.mcfloridalaw.com/practice/domestic-violence"
+                  href="/practice/domestic-violence"
                   className="hover:text-[#D4A017]"
                 >
                   Domestic Violence
@@ -206,7 +198,10 @@ export default function Footer() {
             <h3 className="font-semibold text-lg mb-4">Contact Info</h3>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-3">
-                <FaMapMarkerAlt className="text-[#D4A017] mt-1" />
+                <FaMapMarkerAlt
+                  className="text-[#D4A017] mt-1 flex-shrink-0"
+                  aria-hidden="true"
+                />
                 <span>
                   238 East Davis Boulevard, Ste 202 <br />
                   Tampa, FL 33606
@@ -214,57 +209,35 @@ export default function Footer() {
               </li>
 
               <li className="flex items-center gap-3">
-                <FaPhone className="text-[#D4A017]" />
-                <Link href="tel:8134442817" className="hover:text-[#D4A017]">
+                <FaPhone
+                  className="text-[#D4A017] flex-shrink-0"
+                  aria-hidden="true"
+                />
+                <a href="tel:+18134442817" className="hover:text-[#D4A017]">
                   (813) 444-2817
-                </Link>
+                </a>
               </li>
 
-              {/* <li className="flex items-center gap-3">
-                <FaEnvelope className="text-[#D4A017]" />
-                <Link
-                  href="mailto:attorney@mcfloridalaw.com"
-                  className="hover:text-[#D4A017]"
-                >
-                  attorney@mcfloridalaw.com
-                </Link>
-              </li> */}
               <li className="flex items-center gap-3">
-                <FaEnvelope className="text-[#D4A017]" />
-                <Link
+                <FaEnvelope
+                  className="text-[#D4A017] flex-shrink-0"
+                  aria-hidden="true"
+                />
+                <a
                   href="mailto:office@mcfloridalaw.com"
                   className="hover:text-[#D4A017]"
                 >
                   office@mcfloridalaw.com
-                </Link>
+                </a>
               </li>
-              {/* <li className="flex items-center gap-3">
-                <FaEnvelope className="text-[#D4A017]" />
-                <Link
-                  href="mailto:attorney@mcfloridalaw.com"
-                  className="hover:text-[#D4A017]"
-                >
-                  LsJones131@gmail.com
-                </Link>
-              </li> */}
-
-              {/* <li className="flex items-center gap-3">
-                <FaGlobe className="text-[#D4A017]" />
-                <Link
-                  href="https://mcfloridalaw.com"
-                  target="_blank"
-                  className="hover:text-[#D4A017]"
-                >
-                  mcfloridalaw.com
-                </Link>
-              </li> */}
             </ul>
           </div>
         </div>
 
         {/* Bottom Footer */}
         <div className="border-t border-gray-600 mt-12 pt-5 text-center text-sm">
-          © {new Date().getFullYear()} McCulloch Law P.A. All Rights Reserved.
+          <span suppressHydrationWarning>© {new Date().getFullYear()}</span>{" "}
+          McCulloch Law P.A. All Rights Reserved.
         </div>
       </div>
     </footer>

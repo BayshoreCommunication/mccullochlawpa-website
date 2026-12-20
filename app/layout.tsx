@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import "./globals.css";
 import { Providers } from "./providers";
-import CursorFollower from "@/components/shared/CursorFollower";
 import Footer from "@/components/shared/Footer";
 import Navbar from "@/components/shared/Navbar";
 import { Merriweather } from "next/font/google";
@@ -14,8 +13,9 @@ const merriweather = Merriweather({
 });
 
 export const metadata: Metadata = {
-  title: "McCulloch Law P.A",
-  description: "McCulloch Law P.A website",
+  title: "McCulloch Law, P.A. | Tampa Personal Injury & Criminal Defense Attorney",
+  description:
+    "McCulloch Law, P.A. provides experienced personal injury and criminal defense representation across Tampa Bay. Led by former prosecutor Drew McCulloch. Free 24/7 consultation.",
   metadataBase: new URL("https://www.mcfloridalaw.com"),
   alternates: {
     canonical: "/",

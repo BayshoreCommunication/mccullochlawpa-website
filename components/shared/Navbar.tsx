@@ -10,12 +10,12 @@ import { IoIosCall } from "react-icons/io";
 const Navbar: React.FC = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [isSticky, setIsSticky] = useState(false);
-  const [practiceOpen, setPracticeOpen] = useState(false); // mobile dropdown
+  const [practiceOpen, setPracticeOpen] = useState(false);
   const pathname = usePathname();
 
   useEffect(() => {
     const onScroll = () => setIsSticky(window.scrollY > 150);
-    window.addEventListener("scroll", onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
@@ -34,10 +34,13 @@ const Navbar: React.FC = () => {
       <div className="w-full bg-white text-gray-700 border-b">
         <div className="max-w-[1640px] mx-auto px-8 flex justify-between items-center text-sm py-2">
           <div className="flex items-center gap-4">
-            <div className="flex items-center gap-2">
-              <IoIosCall className="text-[#BA8E2D]" />
+            <a
+              href="tel:+18134442817"
+              className="flex items-center gap-2 hover:text-yellow-700 transition"
+            >
+              <IoIosCall className="text-[#BA8E2D]" aria-hidden="true" />
               <span className="font-medium">(813) 444-2817</span>
-            </div>
+            </a>
 
             <p className="hidden md:block text-gray-600">
               Call a law firm that cares, available 24/7 for a free
@@ -66,37 +69,45 @@ const Navbar: React.FC = () => {
           {/* LOGO */}
           <Link href="/" className="flex items-center">
             <Image
-              src="/images/logo.png"
-              alt="Logo"
-              width={1000}
-              height={500}
+              src="/images/optimized/logo.webp"
+              alt="McCulloch Law, P.A."
+              width={240}
+              height={75}
+              priority
               className="w-[180px] md:w-[240px] h-auto"
             />
           </Link>
 
           {/* DESKTOP MENU */}
-          <nav className="hidden md:flex gap-8 text-gray-800 font-medium items-center">
+          <nav
+            aria-label="Primary navigation"
+            className="hidden md:flex gap-8 text-gray-800 font-medium items-center"
+          >
             {navItems.map((item) =>
               item.dropdown ? (
                 <div key={item.href} className="relative group">
-                  {/* CLICKABLE MAIN LINK */}
                   <Link
                     href={item.href}
+                    aria-current={pathname === item.href ? "page" : undefined}
                     className={`flex items-center gap-1 hover:text-yellow-700 transition ${
                       pathname === item.href ? "text-yellow-700 underline" : ""
                     }`}
                   >
                     {item.label}
-                    <ChevronDown size={16} className="mt-[2px]" />
+                    <ChevronDown
+                      size={16}
+                      aria-hidden="true"
+                      className="mt-[2px]"
+                    />
                   </Link>
 
-                  {/* DROPDOWN */}
                   <div
                     className="
                       absolute left-0 top-[calc(100%+10px)]
                       w-[220px] bg-white shadow-lg rounded-sm
-                      opacity-0 invisible 
-                      group-hover:opacity-100 group-hover:visible 
+                      opacity-0 invisible
+                      group-hover:opacity-100 group-hover:visible
+                      group-focus-within:opacity-100 group-focus-within:visible
                       transition-all duration-300
                       py-2 z-50
                     "
@@ -119,6 +130,7 @@ const Navbar: React.FC = () => {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-current={pathname === item.href ? "page" : undefined}
                   className={`hover:text-yellow-700 transition ${
                     pathname === item.href ? "text-yellow-700 underline" : ""
                   }`}
@@ -131,31 +143,45 @@ const Navbar: React.FC = () => {
 
           {/* MOBILE MENU BUTTON */}
           <button
-            className="md:hidden"
+            type="button"
+            aria-label={
+              mobileOpen ? "Close navigation menu" : "Open navigation menu"
+            }
+            aria-expanded={mobileOpen}
+            className="md:hidden p-2"
             onClick={() => setMobileOpen(!mobileOpen)}
           >
-            {mobileOpen ? <X size={26} /> : <Menu size={26} />}
+            {mobileOpen ? (
+              <X size={26} aria-hidden="true" />
+            ) : (
+              <Menu size={26} aria-hidden="true" />
+            )}
           </button>
 
           {/* MOBILE MENU */}
           {mobileOpen && (
-            <div className="md:hidden absolute top-full left-0 w-full bg-white px-8 py-4 space-y-4 border-t shadow z-40">
+            <nav
+              aria-label="Mobile navigation"
+              className="md:hidden absolute top-full left-0 w-full bg-white px-8 py-4 space-y-4 border-t shadow z-40"
+            >
               {navItems.map((item) =>
                 item.dropdown ? (
                   <div key={item.href}>
                     <button
+                      type="button"
+                      aria-expanded={practiceOpen}
                       className="w-full flex justify-between items-center text-gray-700"
                       onClick={() => setPracticeOpen(!practiceOpen)}
                     >
                       {item.label}
                       <ChevronDown
+                        aria-hidden="true"
                         className={`${
                           practiceOpen ? "rotate-180" : ""
                         } transition`}
                       />
                     </button>
 
-                    {/* MOBILE DROPDOWN */}
                     {practiceOpen && (
                       <div className="ml-4 mt-2 space-y-2">
                         <Link
@@ -179,6 +205,7 @@ const Navbar: React.FC = () => {
                   <Link
                     key={item.href}
                     href={item.href}
+                    aria-current={pathname === item.href ? "page" : undefined}
                     onClick={() => setMobileOpen(false)}
                     className={`block ${
                       pathname === item.href
@@ -190,7 +217,7 @@ const Navbar: React.FC = () => {
                   </Link>
                 )
               )}
-            </div>
+            </nav>
           )}
         </div>
       </header>

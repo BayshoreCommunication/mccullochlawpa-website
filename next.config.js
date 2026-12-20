@@ -1,15 +1,20 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  compress: true,
+  poweredByHeader: false,
   images: {
-    unoptimized: true,
+    formats: ["image/avif", "image/webp"],
+    minimumCacheTTL: 86400,
     remotePatterns: [
       { protocol: "https", hostname: "picsum.photos" },
       { protocol: "https", hostname: "drive.google.com" },
       { protocol: "https", hostname: "lh3.googleusercontent.com" },
       { protocol: "https", hostname: "res.cloudinary.com" },
       { protocol: "https", hostname: "bayshore.nyc3.digitaloceanspaces.com" },
+      { protocol: "https", hostname: "backend-mccullochlawpa.vercel.app" },
       { protocol: "https", hostname: "dashboard-sabbir-nasir.vercel.app" },
       { protocol: "https", hostname: "backend-sabbir-nasir.vercel.app" },
+      { protocol: "https", hostname: "www.mcfloridalaw.com" },
     ],
   },
 
@@ -17,6 +22,23 @@ const nextConfig = {
 
   async headers() {
     return [
+      {
+        source: "/(.*)",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
+      {
+        source: "/images/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=86400, stale-while-revalidate=604800",
+          },
+        ],
+      },
       {
         source: "/Sabbir-Nasir-Transformation-Framework.pdf",
         headers: [

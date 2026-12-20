@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -172,6 +172,17 @@ const testimonials = [
 
 export default function Testimonials() {
   const [activeTestimonial, setActiveTestimonial] = useState<any>(null);
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!activeTestimonial) return;
+    closeBtnRef.current?.focus();
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setActiveTestimonial(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [activeTestimonial]);
 
   return (
     <>
@@ -214,7 +225,7 @@ export default function Testimonials() {
             {testimonials.map((item, index) => (
               <SwiperSlide key={index}>
                 <Reveal>
-                  <div className="bg-[#373333] rounded-2xl p-6 h-full flex flex-col cursor-pointer" onClick={() => setActiveTestimonial(item)}>
+                  <div className="bg-[#373333] rounded-2xl p-6 h-full flex flex-col">
                     {/* Review */}
                     <p className="text-sm text-white leading-relaxed line-clamp-3">
                       {item.review}
@@ -222,8 +233,10 @@ export default function Testimonials() {
 
                     {/* Read More */}
                     <button
+                      type="button"
+                      aria-label={`Read full testimonial from ${item.name}`}
                       onClick={() => setActiveTestimonial(item)}
-                      className="mt-2 text-sm text-primary font-medium self-start"
+                      className="mt-2 text-sm text-[#E5B84B] font-medium self-start hover:underline"
                     >
                       Read More
                     </button>
@@ -237,9 +250,17 @@ export default function Testimonials() {
                     </div>
 
                     {/* Rating */}
-                    <div className="mt-3">
+                    <div
+                      className="mt-3"
+                      role="img"
+                      aria-label={`${item.rating} out of 5 stars`}
+                    >
                       {Array.from({ length: item.rating }).map((_, i) => (
-                        <span key={i} className="text-orange-400 text-xl">
+                        <span
+                          key={i}
+                          aria-hidden="true"
+                          className="text-orange-400 text-xl"
+                        >
                           ★
                         </span>
                       ))}
@@ -254,12 +275,24 @@ export default function Testimonials() {
 
       {/* MODAL */}
       {activeTestimonial && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 px-4">
-          <div className="bg-white max-w-xl w-full rounded-2xl p-6 relative">
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Testimonial from ${activeTestimonial.name}`}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 px-4"
+          onClick={() => setActiveTestimonial(null)}
+        >
+          <div
+            className="bg-white max-w-xl w-full rounded-2xl p-6 relative"
+            onClick={(e) => e.stopPropagation()}
+          >
             {/* Close */}
             <button
+              ref={closeBtnRef}
+              type="button"
+              aria-label="Close testimonial"
               onClick={() => setActiveTestimonial(null)}
-              className="absolute top-4 right-4 text-gray-500 text-xl"
+              className="absolute top-4 right-4 text-gray-500 text-xl px-2"
             >
               ✕
             </button>
@@ -273,9 +306,16 @@ export default function Testimonials() {
               {activeTestimonial.review}
             </p>
 
-            <div>
+            <div
+              role="img"
+              aria-label={`${activeTestimonial.rating} out of 5 stars`}
+            >
               {Array.from({ length: activeTestimonial.rating }).map((_, i) => (
-                <span key={i} className="text-orange-400 text-xl">
+                <span
+                  key={i}
+                  aria-hidden="true"
+                  className="text-orange-400 text-xl"
+                >
                   ★
                 </span>
               ))}
