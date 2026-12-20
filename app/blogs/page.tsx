@@ -4,8 +4,9 @@ import BlogPage from "@/components/blog/BlogPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blogs & Legal Articles | McCulloch Law, P.A.",
-  description: "Stay informed with legal articles, blogs, and insights from McCulloch Law, P.A. regarding personal injury and criminal defense in Florida.",
+  title: "Florida Legal Tips on Injury Claims and Criminal Charges",
+  description:
+    "Read McCulloch Law's blog for clear guidance on Florida personal injury claims, DUI, drug arrests and your rights after an accident or charge. Updated often.",
   alternates: {
     canonical: "/blogs",
   },

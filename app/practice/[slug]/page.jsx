@@ -2,6 +2,7 @@ import React from "react";
 import parse from "html-react-parser";
 import { notFound } from "next/navigation";
 import { PersonalInjuryServices, CriminalInjuryServices } from "@/config/data";
+import { PRACTICE_METADATA } from "@/config/practiceMetadata";
 import BreadcrumbSection from "@/components/shared/BreadcrumbSection";
 import Image from "next/image";
 import Link from "next/link";
@@ -23,12 +24,16 @@ export async function generateMetadata({ params }) {
 
   if (!service) return {};
 
+  const meta = PRACTICE_METADATA[service.slug];
+  const title = meta?.title ?? service.title;
+  const description = meta?.description ?? service.description;
+
   return {
-    title: service.title,
-    description: service.description,
+    title,
+    description,
     openGraph: {
-      title: service.title,
-      description: service.description,
+      title,
+      description,
       images: service.image,
       url: `https://www.mcfloridalaw.com/practice/${service.slug}`,
       type: "article",

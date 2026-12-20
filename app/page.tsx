@@ -17,9 +17,9 @@ const CaseSection = dynamic(() => import("@/components/home/CaseSection"), {
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "McCulloch Law, P.A. | Tampa Personal Injury & Criminal Defense Attorney",
+  title: "Injured or Charged in Tampa? Call a Former Prosecutor Now",
   description:
-    "McCulloch Law, P.A. offers trusted personal injury and criminal defense representation across Tampa Bay. Former state prosecutor Drew McCulloch available 24/7.",
+    "McCulloch Law, P.A. defends Tampa Bay clients in personal injury and criminal cases. Led by former state prosecutor Drew McCulloch. Call (813) 444-2817 24/7.",
   alternates: {
     canonical: "/",
   },

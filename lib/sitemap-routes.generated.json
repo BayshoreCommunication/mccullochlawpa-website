@@ -1,13 +1,13 @@
 [
   {
     "path": "",
-    "lastModified": "2026-12-20T07:35:06.166Z",
+    "lastModified": "2026-12-20T08:25:31.003Z",
     "changeFrequency": "daily",
     "priority": 1
   },
   {
     "path": "/about",
-    "lastModified": "2026-06-24T03:30:06.732Z",
+    "lastModified": "2026-12-20T08:25:31.030Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },
@@ -37,7 +37,7 @@
   },
   {
     "path": "/blogs",
-    "lastModified": "2026-06-24T03:30:42.003Z",
+    "lastModified": "2026-12-20T08:25:31.116Z",
     "changeFrequency": "daily",
     "priority": 0.8
   },
@@ -55,7 +55,7 @@
   },
   {
     "path": "/contact",
-    "lastModified": "2026-06-24T03:30:29.990Z",
+    "lastModified": "2026-12-20T08:25:31.143Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },
@@ -103,7 +103,7 @@
   },
   {
     "path": "/practice",
-    "lastModified": "2026-06-24T03:30:16.933Z",
+    "lastModified": "2026-12-20T08:25:31.077Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },
@@ -139,7 +139,7 @@
   },
   {
     "path": "/testimonials",
-    "lastModified": "2026-06-24T03:30:21.707Z",
+    "lastModified": "2026-12-20T08:25:31.099Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },

@@ -7,8 +7,9 @@ import React from "react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About The Attorney | McCulloch Law, P.A.",
-  description: "Learn more about Attorney Drew McCulloch and the steady, reliable support McCulloch Law, P.A. provides in personal injury and criminal defense cases.",
+  title: "Meet Drew McCulloch, Former Prosecutor Fighting for Tampa",
+  description:
+    "Meet Attorney Drew McCulloch, a former state prosecutor with over 15 years of trial experience in injury and criminal defense across Tampa Bay. Free consult.",
   alternates: {
     canonical: "/about",
   },

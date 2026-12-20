@@ -7,8 +7,9 @@ import Expect from "@/components/home/Expect";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Testimonials | McCulloch Law, P.A.",
-  description: "Read testimonials and reviews from clients who have trusted McCulloch Law, P.A. with their personal injury and criminal defense cases.",
+  title: "Read 5-Star Reviews From the Tampa Bay Clients We Helped",
+  description:
+    "See why Tampa Bay clients rate McCulloch Law, P.A. 5 out of 5 stars. Read real reviews on criminal defense, DUI and traffic cases, then call (813) 444-2817.",
   alternates: {
     canonical: "/testimonials",
   },

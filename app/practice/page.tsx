@@ -4,8 +4,9 @@ import CriminalDefense from "@/components/practice/CriminalDefense";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Practice Areas | McCulloch Law, P.A.",
-  description: "Explore the legal services offered by McCulloch Law, P.A. in personal injury and criminal defense in the Greater Tampa Bay Area.",
+  title: "Personal Injury and Criminal Defense Help Across Tampa Bay",
+  description:
+    "Explore McCulloch Law's personal injury and criminal defense services in Tampa Bay, from car crashes to DUI and drug charges. Free consultation, open 24/7.",
   alternates: {
     canonical: "/practice",
   },
