@@ -33,6 +33,7 @@ import CanDomesticViolenceChargesBeDroppedInFlorida from "@/components/static-bl
 import CommonMistakesThatReduceYourAccidentSettlementInFlorida from "@/components/static-blogs/blogs/common-mistakes-that-reduce-your-accident-settlement-in-florida";
 import HowCriminalChargesAffectYourFutureEmploymentInFlorida from "@/components/static-blogs/blogs/how-criminal-charges-affect-your-future-employment-in-florida";
 import WhatHappensAfterADrugArrestInFlorida from "@/components/static-blogs/blogs/what-happens-after-a-drug-arrest-in-florida";
+import WhatToDoAfterADogBiteInFlorida from "@/components/static-blogs/blogs/what-to-do-after-a-dog-bite-in-florida";
 import { staticBlogs } from "@/components/static-blogs/staticBlogData";
 
 // ---------- Styling ----------
@@ -71,6 +72,8 @@ const SLUG_ALIASES: Record<string, string> = {
     "how-criminal-charges-affect-your-future-employment-in-florida",
   "mcculloch-law-what-happens-after-drug-arrest-florida":
     "what-happens-after-a-drug-arrest-in-florida",
+  "mcculloch-law-what-to-do-after-dog-bite-in-florida":
+    "what-to-do-after-a-dog-bite-in-florida",
 };
 
 function resolveStaticSlug(rawSlug: string): string {
@@ -155,6 +158,10 @@ export async function generateMetadata({
 // ---------- MAIN PAGE ----------
 export default async function Page({ params }: { params: { slug: string } }) {
   const resolvedParamSlug = resolveStaticSlug(params.slug);
+
+  if (resolvedParamSlug === "what-to-do-after-a-dog-bite-in-florida") {
+    return <WhatToDoAfterADogBiteInFlorida />;
+  }
 
   if (resolvedParamSlug === "what-happens-after-a-drug-arrest-in-florida") {
     return <WhatHappensAfterADrugArrestInFlorida />;

@@ -37,7 +37,7 @@
   },
   {
     "path": "/blogs",
-    "lastModified": "2026-12-20T08:25:31.116Z",
+    "lastModified": "2026-12-20T08:27:06.808Z",
     "changeFrequency": "daily",
     "priority": 0.8
   },
@@ -55,7 +55,7 @@
   },
   {
     "path": "/contact",
-    "lastModified": "2026-12-20T08:25:31.143Z",
+    "lastModified": "2026-12-20T08:27:07.073Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },
@@ -103,7 +103,7 @@
   },
   {
     "path": "/practice",
-    "lastModified": "2026-12-20T08:25:31.077Z",
+    "lastModified": "2026-12-20T08:27:07.521Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },
@@ -139,7 +139,7 @@
   },
   {
     "path": "/testimonials",
-    "lastModified": "2026-12-20T08:25:31.099Z",
+    "lastModified": "2026-12-20T08:27:07.656Z",
     "changeFrequency": "weekly",
     "priority": 0.8
   },

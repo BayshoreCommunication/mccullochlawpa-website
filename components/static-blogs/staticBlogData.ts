@@ -790,7 +790,35 @@ export const whatHappensAfterADrugArrestInFloridaBlog = {
   },
 };
 
+export const whatToDoAfterADogBiteInFloridaBlog = {
+  title: "What to Do After a Dog Bite in Florida?",
+  metaTitle: "What to Do After a Dog Bite in Florida",
+  metaDescription:
+    "Bitten by a dog in Florida? See the exact steps to take, how strict liability works, and your filing deadline. Free Tampa Bay consultation, open 24/7.",
+  slug: "what-to-do-after-a-dog-bite-in-florida",
+  date: "December 21, 2026",
+  createdAt: "2026-12-21T00:00:00.000Z",
+  updatedAt: "2026-12-21T00:00:00.000Z",
+  category: "Personal Injury",
+  published: true,
+  excerpt:
+    "Clean the wound, get same-day medical care, report the bite, and understand Florida's strict liability rule under Statute 767.04 before speaking with insurance.",
+  featuredImage: {
+    image: {
+      url: "/images/static-blogs/mcculloch-law-what-to-do-after-dog-bite-in-florida.webp",
+    },
+    altText:
+      "McCulloch Law graphic showing a barking dog, an injured arm, a gavel, first aid kit, and a Florida dog bite claim form.",
+    title: "What to Do After a Dog Bite in Florida? Legal Guide",
+    description:
+      "Learn what to do after a dog bite in Florida with this legal guide from McCulloch Law, P.A. Discover essential steps for medical treatment, documenting your injuries, understanding Florida liability laws, and filing a dog bite claim to protect your rights.",
+    caption:
+      "Know the critical steps to take after a Florida dog bite—from medical care to filing a claim—with McCulloch Law, P.A.",
+  },
+};
+
 export const staticBlogs = [
+  whatToDoAfterADogBiteInFloridaBlog,
   whatHappensAfterADrugArrestInFloridaBlog,
   howCriminalChargesAffectYourFutureEmploymentInFloridaBlog,
   commonCausesOfRideshareAccidentsTampaBlog,
