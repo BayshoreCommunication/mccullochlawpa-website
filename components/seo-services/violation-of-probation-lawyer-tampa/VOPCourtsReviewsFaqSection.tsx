@@ -330,22 +330,24 @@ export function VOPFAQSection() {
                   key={faq.question}
                   className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm"
                 >
-                  <button
-                    type="button"
-                    aria-expanded={isOpen}
-                    onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="w-full flex items-center justify-between gap-4 p-5 text-left"
-                  >
-                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
-                      {faq.question}
-                    </h3>
-                    <FaChevronDown
-                      aria-hidden="true"
-                      className={`w-4 h-4 text-[#8A6516] shrink-0 transition-transform duration-200 ${
-                        isOpen ? "rotate-180" : ""
-                      }`}
-                    />
-                  </button>
+                  <h3>
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() => setOpenIndex(isOpen ? null : idx)}
+                      className="w-full flex items-center justify-between gap-4 p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8A6516] focus-visible:ring-inset"
+                    >
+                      <span className="text-base sm:text-lg font-bold text-slate-900">
+                        {faq.question}
+                      </span>
+                      <FaChevronDown
+                        aria-hidden="true"
+                        className={`w-4 h-4 text-[#8A6516] shrink-0 transition-transform duration-200 ${
+                          isOpen ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                  </h3>
                   {isOpen && (
                     <div className="px-5 pb-5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 pt-3">
                       {faq.answer}

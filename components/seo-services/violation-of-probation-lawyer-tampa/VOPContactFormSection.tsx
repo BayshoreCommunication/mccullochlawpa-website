@@ -174,7 +174,9 @@ export default function VOPContactFormSection() {
                   />
                 </div>
                 {submitError && (
-                  <p className="text-sm text-red-700">{submitError}</p>
+                  <p role="alert" className="text-sm text-red-700">
+                    {submitError}
+                  </p>
                 )}
                 <button
                   type="submit"

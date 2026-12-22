@@ -30,9 +30,9 @@ export default function VOPHero() {
             <div className="relative w-full h-[380px] sm:h-[460px] md:h-[520px] lg:h-[580px] flex items-end justify-center lg:justify-start lg:pl-2 xl:pl-6">
               <Image
                 src="/images/optimized/attorney.webp"
-                alt="Attorney Drew McCulloch former Tampa Assistant State Attorney defending Florida VOP cases in courtrooms"
-                title="Tampa Probation Violation Lawyer Drew McCulloch Law PA"
-                data-description="Former Tampa Assistant State Attorney Drew McCulloch brings extensive criminal trial experience to defending violation of probation cases across Greater Tampa Bay."
+                alt="Drew McCulloch Tampa criminal defense lawyer representing clients in probation violation hearings"
+                title="Drew McCulloch Tampa Violation of Probation Attorney"
+                data-description="Attorney Drew McCulloch at McCulloch Law, P.A. reviews probation violation affidavits, warrants, and evidence for clients throughout Tampa and Hillsborough County."
                 fill
                 priority
                 className="object-contain object-bottom drop-shadow-2xl hover:scale-[1.01] transition-transform duration-300 lg:max-w-[82%] xl:max-w-[80%]"
