@@ -4,6 +4,7 @@ import "./globals.css";
 import { Providers } from "./providers";
 import Footer from "@/components/shared/Footer";
 import Navbar from "@/components/shared/Navbar";
+import ScrollToTop from "@/components/shared/ScrollToTop";
 import { Merriweather } from "next/font/google";
 
 const merriweather = Merriweather({
@@ -38,6 +39,7 @@ export default function RootLayout({
           <Navbar />
           <main>{children}</main>
           <Footer />
+          <ScrollToTop />
         </Providers>
       </body>
     </html>
