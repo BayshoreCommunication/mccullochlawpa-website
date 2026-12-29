@@ -287,7 +287,7 @@ export default async function WhatToDoAfterADeliveryTruckAccidentInTampa() {
 
       <div className="max-w-[1620px] mx-auto px-6 lg:px-8 py-12">
         <div className="flex flex-col lg:flex-row gap-12 xl:gap-20">
-          <article className="w-full lg:flex-1">
+          <article className="w-full min-w-0 lg:flex-1">
             <figure className="mb-8">
               <div className="w-full overflow-hidden rounded-md bg-gray-50">
                 <Image
@@ -401,7 +401,7 @@ export default async function WhatToDoAfterADeliveryTruckAccidentInTampa() {
               </p>
 
               <figure className="my-8 rounded-md border border-gray-200 bg-gray-50 p-5 md:p-6">
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
                   {firstSteps.map((item) => (
                     <div
                       key={item.step}
@@ -411,7 +411,7 @@ export default async function WhatToDoAfterADeliveryTruckAccidentInTampa() {
                           : "border border-slate-700/60"
                       }`}
                     >
-                      <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#BA8E2D] text-xs font-bold text-white mb-3">
+                      <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#BA8E2D] text-xs font-bold text-[#1B2639] mb-3">
                         {item.step}
                       </span>
                       <p className="text-sm leading-6 text-white/95">
@@ -557,7 +557,7 @@ export default async function WhatToDoAfterADeliveryTruckAccidentInTampa() {
                 camera monitoring. The paper trail decides it.
               </p>
 
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 my-6">
+              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4 my-6">
                 {stats.map((item) => (
                   <div
                     key={item.value}
@@ -647,7 +647,7 @@ export default async function WhatToDoAfterADeliveryTruckAccidentInTampa() {
                 <div className="mt-5">
                   <a
                     href="tel:+18134442817"
-                    className="inline-block rounded bg-[#BA8E2D] px-6 py-3 font-semibold text-white hover:bg-[#a67d24] transition"
+                    className="inline-block rounded bg-white px-6 py-3 font-semibold text-[#1B2639] hover:bg-gray-100 transition"
                   >
                     Call (813) 444-2817
                   </a>
@@ -734,12 +734,18 @@ export default async function WhatToDoAfterADeliveryTruckAccidentInTampa() {
                     </div>
                   ))}
                 </div>
-                <div className="mt-4 flex justify-between text-xs text-gray-500 border-t border-gray-200 pt-2">
-                  <span>0</span>
-                  <span>90</span>
-                  <span>183</span>
-                  <span>365</span>
-                  <span>730</span>
+                <div className="relative mt-4 h-5 text-xs text-gray-500 border-t border-gray-200 pt-2">
+                  <span className="absolute left-0 top-2">0</span>
+                  <span className="absolute left-[12.3%] top-2 -translate-x-1/2">
+                    90
+                  </span>
+                  <span className="absolute left-[25%] top-2 -translate-x-1/2">
+                    183
+                  </span>
+                  <span className="absolute left-[50%] top-2 -translate-x-1/2">
+                    365
+                  </span>
+                  <span className="absolute right-0 top-2">730</span>
                 </div>
                 <p className="mt-1 text-center text-xs text-gray-500">
                   Days after the crash
