@@ -817,7 +817,35 @@ export const whatToDoAfterADogBiteInFloridaBlog = {
   },
 };
 
+export const whatToDoAfterADeliveryTruckAccidentInTampaBlog = {
+  title: "What to Do After a Delivery Truck Accident in Tampa",
+  metaTitle: "Delivery Truck Accident in Tampa? Your First Steps",
+  metaDescription:
+    "Hit by a delivery truck in Tampa? See the 14-day PIP rule, who may be liable and how to secure evidence before it disappears. Free consultation, 24/7.",
+  slug: "what-to-do-after-a-delivery-truck-accident-in-tampa",
+  date: "December 29, 2026",
+  createdAt: "2026-12-29T00:00:00.000Z",
+  updatedAt: "2026-12-29T00:00:00.000Z",
+  category: "Truck Accidents",
+  published: true,
+  excerpt:
+    "Call 911, photograph the delivery van and company markings, and see a doctor within 14 days so your Florida PIP benefits survive. Learn who may be liable and how to lock down evidence fast.",
+  featuredImage: {
+    image: {
+      url: "/images/static-blogs/mcculloch-law-delivery-truck-accident-in-tampa-guide.webp",
+    },
+    altText:
+      "McCulloch Law graphic of a delivery truck and car crash in Tampa beside a gavel and Florida truck accident law books.",
+    title: "What to Do After a Delivery Truck Accident in Tampa",
+    description:
+      "Learn what to do after a delivery truck accident in Tampa with this legal guide from McCulloch Law, P.A. Discover key steps for documenting the crash, seeking medical care, and protecting your rights under Florida truck accident law.",
+    caption:
+      "Know the essential legal steps to take after a Tampa delivery truck accident with guidance from McCulloch Law, P.A.",
+  },
+};
+
 export const staticBlogs = [
+  whatToDoAfterADeliveryTruckAccidentInTampaBlog,
   whatToDoAfterADogBiteInFloridaBlog,
   whatHappensAfterADrugArrestInFloridaBlog,
   howCriminalChargesAffectYourFutureEmploymentInFloridaBlog,
